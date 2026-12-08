@@ -165,58 +165,74 @@ def extract_links(messages):
 
 # ── Fetching ────────────────────────────────────────────────────────────────
 def fetch_one(url):
+    started = time.time()
+    def _result(status=0, final_url=url, title="", description="", body="", error="", content_type=""):
+        return {
+            "status": status,
+            "final_url": final_url,
+            "title": title,
+            "description": description,
+            "body": body,
+            "error": error,
+            "content_type": (content_type or "")[:120],
+            "response_ms": int((time.time() - started) * 1000),
+            "last_checked": datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
+        }
     try:
         resp = requests.get(url, headers=HEADERS, timeout=FETCH_TIMEOUT,
-                            allow_redirects=True)
+                            allow_redirects=True, stream=True)
         status = resp.status_code
         final_url = resp.url
+        ct = resp.headers.get("Content-Type", "")
 
         if status != 200:
-            return {"status": status, "final_url": final_url, "title": "",
-                    "description": "", "body": f"HTTP {status}",
-                    "error": f"HTTP {status}"}
+            resp.close()
+            return _result(status=status, final_url=final_url, body=f"HTTP {status}", error=f"HTTP {status}", content_type=ct)
 
-        ct = resp.headers.get("Content-Type", "")
-        if "text/html" not in ct:
-            return {"status": status, "final_url": final_url, "title": "",
-                    "description": "", "body": f"Non-HTML: {ct[:60]}",
-                    "error": ""}
+        if "text/html" not in ct.lower() and "application/xhtml" not in ct.lower():
+            resp.close()
+            return _result(status=status, final_url=final_url, body=f"Non-HTML: {ct[:60]}", error="", content_type=ct)
 
-        soup = BeautifulSoup(resp.text, "html.parser")
+        content = b""
+        limit = 512_000
+        for chunk in resp.iter_content(chunk_size=8192):
+            if not chunk:
+                break
+            content += chunk
+            if len(content) >= limit:
+                break
+        resp.close()
+        html = content.decode(resp.encoding or "utf-8", errors="replace")
+        soup = BeautifulSoup(html, "html.parser")
         title = ""
         if soup.title and soup.title.string:
             title = soup.title.string.strip()[:200]
         og = soup.find("meta", property="og:title")
-        if og:
+        if og and og.get("content"):
             title = og.get("content", title)[:200]
 
         desc = ""
         md = soup.find("meta", attrs={"name": "description"})
-        if md:
+        if md and md.get("content"):
             desc = md.get("content", "")[:300]
         ogd = soup.find("meta", property="og:description")
-        if ogd:
+        if ogd and ogd.get("content"):
             desc = ogd.get("content", desc)[:300]
 
         for t in soup(["script", "style", "noscript"]):
             t.decompose()
         body = soup.get_text(" ", strip=True)[:800]
 
-        return {"status": status, "final_url": final_url, "title": title,
-                "description": desc, "body": body, "error": ""}
+        return _result(status=status, final_url=final_url, title=title, description=desc, body=body, error="", content_type=ct)
 
     except requests.exceptions.Timeout:
-        return {"status": 0, "final_url": url, "title": "", "description": "",
-                "body": "", "error": "Timeout"}
+        return _result(error="Timeout")
     except requests.exceptions.SSLError:
-        return {"status": 0, "final_url": url, "title": "", "description": "",
-                "body": "", "error": "SSL Error"}
+        return _result(error="SSL Error")
     except requests.exceptions.ConnectionError as e:
-        return {"status": 0, "final_url": url, "title": "", "description": "",
-                "body": "", "error": f"ConnErr: {str(e)[:80]}"}
+        return _result(error=f"ConnErr: {str(e)[:80]}")
     except Exception as e:
-        return {"status": 0, "final_url": url, "title": "", "description": "",
-                "body": "", "error": str(e)[:120]}
+        return _result(error=str(e)[:120])
 
 
 # ── Progress / CSV ──────────────────────────────────────────────────────────
@@ -277,36 +293,47 @@ def clean_context(text):
 def generate_summary(record):
     """Generate a one-line summary from title + description + body."""
     parts = []
-    if record.get("title"):
-        parts.append(record["title"].strip())
-    if record.get("description"):
-        desc = record["description"].strip()
-        if desc and (not parts or desc != parts[0]):
-            parts.append(desc[:200])
-    if not parts and record.get("body"):
-        # Use first sentence of body
-        body = record["body"].strip()
-        first_sentence = re.split(r'[.!?]\s', body)
-        if first_sentence:
-            parts.append(first_sentence[0][:200])
+    title = clean_context(record.get("title", ""))
+    desc = clean_context(record.get("description", ""))
+    body = clean_context(record.get("body", ""))
+    if title:
+        parts.append(title)
+    if desc and (not parts or desc.lower() != title.lower()):
+        first_sentence = re.split(r'[.!?]\s', desc)
+        if first_sentence and first_sentence[0].strip():
+            parts.append(first_sentence[0][:220])
+    if not parts and body:
+        parts.append(body[:220])
     summary = " — ".join(parts) if parts else ""
-    return summary[:400]
+    return summary[:500]
 
 
 def write_csv(data):
     if not data:
         return
-    fields = ["url", "title", "description", "body", "status",
+    base_fields = ["url", "title", "description", "body", "status",
               "final_url", "author", "timestamp", "context",
-              "also_mentioned_by", "error", "summary"]
+              "also_mentioned_by", "error", "summary",
+              "content_type", "response_ms", "last_checked", "status_class", "fail_count"]
+    # include any extra fields seen (future-proof)
+    extra = []
+    seen = set(base_fields)
+    for r in data:
+        for k in r.keys():
+            if k not in seen:
+                seen.add(k)
+                extra.append(k)
+    fields = base_fields + extra
     tmp = OUTPUT_CSV + ".tmp"
     with open(tmp, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=fields)
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
         w.writeheader()
         for r in data:
             row = {k: r.get(k, "") for k in fields}
-            row["context"] = clean_context(row["context"])
-            row["summary"] = generate_summary(r)
+            row["context"] = clean_context(row.get("context", ""))
+            row["title"] = clean_context(row.get("title", ""))
+            row["description"] = clean_context(row.get("description", ""))
+            row["summary"] = generate_summary(row)
             # Strip NUL from all fields
             for k in row:
                 if isinstance(row[k], str):
@@ -400,6 +427,11 @@ def main():
                     "also_mentioned_by": ", ".join(
                         link.get("mentioned_by", [])),
                     "error": result.get("error", ""),
+                    "content_type": result.get("content_type", ""),
+                    "response_ms": result.get("response_ms", 0),
+                    "last_checked": result.get("last_checked", ""),
+                    "status_class": "alive" if result.get("status") == 200 else ("uncertain" if result.get("status", 0) in (0,401,403,429,500,502,503,504,521,522,523,524) else "dead"),
+                    "fail_count": 0 if result.get("status") == 200 else 1,
                 }
                 results.append(entry)
 
