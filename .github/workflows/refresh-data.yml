@@ -45,6 +45,7 @@ jobs:
       - name: Run quick data checks
         run: |
           python3 -m py_compile build_final_dataset.py run_overnight.py recheck_links.py
+          python3 -m unittest discover -s tests -p 'test_*.py'
           python3 - <<'PY'
           import csv, json
           rows=list(csv.DictReader(open('final_links.csv',encoding='utf-8')))
