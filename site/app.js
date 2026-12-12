@@ -23,25 +23,43 @@ function escapeHtml(str) {
   }[c]));
 }
 
+function safeHref(url) {
+  try {
+    const u = new URL(url, window.location.origin);
+    if (u.protocol === "http:" || u.protocol === "https:") return u.href;
+  } catch {}
+  return "#";
+}
+
 function render() {
   const start = state.page * PAGE_SIZE;
   const pageItems = state.filtered.slice(start, start + PAGE_SIZE);
 
-  els.results.innerHTML = pageItems.map((item) => `
+  els.results.innerHTML = pageItems.map((item) => {
+    const href = safeHref(item.url);
+    const domain = item.domain || "";
+    const checked = item.last_checked ? `Checked ${escapeHtml(item.last_checked.slice(0, 10))}` : "Not rechecked yet";
+    const finalUrl = item.final_url && item.final_url !== item.url ? `<span class="meta">Final: ${escapeHtml(item.final_url)}</span>` : "";
+    return `
     <li>
-      <a class="title" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">
+      <a class="title" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">
         ${escapeHtml(item.title || item.url)}
       </a>
       ${item.summary ? `<p class="summary">${escapeHtml(item.summary)}</p>` : ""}
+      <div class="meta-row">
+        ${domain ? `<span class="meta domain">${escapeHtml(domain)}</span>` : ""}
+        <span class="meta">${checked}</span>
+      </div>
+      ${finalUrl}
       <span class="url">${escapeHtml(item.url)}</span>
-    </li>
-  `).join("");
+    </li>`;
+  }).join("");
 
   els.empty.hidden = state.filtered.length !== 0;
 
   const totalPages = Math.max(1, Math.ceil(state.filtered.length / PAGE_SIZE));
   els.pager.hidden = state.filtered.length <= PAGE_SIZE;
-  els.pageInfo.textContent = `Page ${state.page + 1} of ${totalPages}`;
+  els.pageInfo.textContent = `Page ${state.page + 1} of ${totalPages} (${state.filtered.length.toLocaleString()} results)`;
   els.prev.disabled = state.page === 0;
   els.next.disabled = state.page >= totalPages - 1;
 }
@@ -88,12 +106,14 @@ els.next.addEventListener("click", () => {
 fetch("data.json")
   .then((res) => res.json())
   .then((data) => {
-    state.all = data.map((item) => ({
+    const items = Array.isArray(data) ? data : (data.items || []);
+    state.all = items.map((item) => ({
       ...item,
-      _haystack: `${item.title || ""} ${item.summary || ""} ${item.url}`.toLowerCase(),
+      _haystack: `${item.title || ""} ${item.summary || ""} ${item.url || ""} ${item.domain || ""} ${item.final_url || ""}`.toLowerCase(),
     }));
     state.filtered = state.all;
-    els.subtitle.textContent = `${state.all.length.toLocaleString()} links`;
+    const meta = !Array.isArray(data) && data.generated_at ? ` · updated ${String(data.generated_at).slice(0, 10)}` : "";
+    els.subtitle.textContent = `${state.all.length.toLocaleString()} links${meta}`;
     render();
   })
   .catch((err) => {

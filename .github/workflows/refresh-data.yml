@@ -21,25 +21,45 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
-      DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
       DISCORD_CHANNEL_ID: ${{ vars.DISCORD_CHANNEL_ID || '986617857133649921' }}
       GH_TOKEN: ${{ github.token }}
     steps:
-      - name: Check for DISCORD_TOKEN secret
-        run: |
-          if [ -z "$DISCORD_TOKEN" ]; then
-            echo "::error::Repository secret DISCORD_TOKEN is not set (Settings → Secrets and variables → Actions)."
-            exit 1
-          fi
-
       - uses: actions/checkout@v5
 
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
 
       - name: Run export + rebuild
-        run: bash scripts/export_discord.sh
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+        run: |
+          if [ -z "$DISCORD_TOKEN" ]; then
+            echo "::error::Repository secret DISCORD_TOKEN is not set (Settings → Secrets and variables → Actions)."
+            exit 1
+          fi
+          bash scripts/export_discord.sh
+
+      - name: Run quick data checks
+        run: |
+          python3 -m py_compile build_final_dataset.py run_overnight.py recheck_links.py
+          python3 -m unittest discover -s tests -p 'test_*.py'
+          python3 - <<'PY'
+          import csv, json
+          rows=list(csv.DictReader(open('final_links.csv',encoding='utf-8')))
+          data=json.load(open('final_links.json',encoding='utf-8'))
+          assert rows, 'final_links.csv is empty'
+          assert data, 'final_links.json is empty'
+          assert len(rows) == len(data), (len(rows), len(data))
+          # basic schema/sanity
+          for item in data[:1000]:
+              assert item.get('url','').startswith(('http://','https://'))
+              assert '<' not in (item.get('title') or '')
+              assert '<' not in (item.get('summary') or '')
+          print('ok', len(data))
+          PY
 
       - name: Open pull request with refreshed data
         run: |
