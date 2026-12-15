@@ -4,6 +4,8 @@ A searchable directory of links posted in FMHY's `#remove-sites` Discord
 channel — deduplicated, dead-link-filtered, and paired with a short
 auto-generated description for each site.
 
+<img width="2432" height="1324" alt="image" src="https://github.com/user-attachments/assets/7f9dad22-4005-4147-bb81-125d7fb97ce1" />
+
 - `site/` — the static website (vanilla HTML/JS, served with Bun)
 - `final_links.csv` / `final_links.json` — the curated dataset (live links only, deduped)
 - `dead_links.csv` — everything excluded (403/404/timeouts/etc.), kept for reference
