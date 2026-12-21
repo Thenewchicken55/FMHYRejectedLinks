@@ -6004,3 +6004,40 @@ https://allcheck.app,403,HTTP 403,unknown
 https://stability.taxidev.me,0,Timeout,KodiPrime / FreePrimeHeckYeah
 https://github.com/nourddinachi20-rgb/KOMA,404,HTTP 404,nbats
 https://shadowcore.ru,403,HTTP 403,Yoshi/MTG
+https://thecustomrom.com,403,HTTP 403,nbats
+https://flicks.is,403,HTTP 403,nbats
+https://unityunreal.com,403,HTTP 403,Yoshi/MTG
+https://geoconvert.org,429,HTTP 429,nbats
+https://www.cdc.gov/Free-Mind,403,HTTP 403,nbats
+https://watchkdrama.co,0,"ConnErr: HTTPSConnectionPool(host='watchkdrama.co', port=443): Max retries exceeded with ",nbats
+https://github.com/EthanYoQ/Invoice-Downloader/blob/main/README.en.md,404,HTTP 404,nbats
+https://adsb.lol,403,HTTP 403,nbats
+https://myanimeroll.in,403,HTTP 403,Molham
+https://doomseeker.drdteam.org,0,"ConnErr: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",nbats
+https://tickerstat.com/screener,429,HTTP 429,nbats
+https://www.spotydownloader.com,403,HTTP 403,nbats
+https://music-taste-atlas.vercel.app,429,HTTP 429,nbats
+https://chunksout.com,403,HTTP 403,nbats
+https://codeberg.org/ethical-foss/ai-free-foss-alternatives,403,HTTP 403,nbats
+https://www.downthemall.org,404,HTTP 404,March 🇬🇧 🇨🇭
+https://cinehd.dev,0,"ConnErr: HTTPSConnectionPool(host='cinehd.dev', port=443): Max retries exceeded with url:",unknown
+https://elibrary.dev,0,"ConnErr: HTTPSConnectionPool(host='elibrary.dev', port=443): Max retries exceeded with ur",unknown
+https://www.computec.ch/projekte/browserrecon/?s=scan,403,HTTP 403,unknown
+https://yavka.net,503,HTTP 503,unknown
+https://www.reddit.com/r/coolguides,403,HTTP 403,JVAV
+https://matchora.lol,402,HTTP 402,nbats
+https://dripcord.me,403,HTTP 403,unknown
+https://aniwave.cx,0,"ConnErr: HTTPSConnectionPool(host='aniwave.cx', port=443): Max retries exceeded with url:",nbats
+https://www.pokearena2d.com,403,HTTP 403,unknown
+https://sci-hub.li,403,HTTP 403,unknown
+https://healthvietnam.com/en/tools,403,HTTP 403,unknown
+https://www.translatormax.com,403,HTTP 403,unknown
+https://voyspeak.com,0,"ConnErr: HTTPSConnectionPool(host='voyspeak.com', port=443): Max retries exceeded with ur",unknown
+https://pineconemc.ru/),404,HTTP 404,f0nax)
+https://www.derinport.com/index.php,0,"ConnErr: HTTPSConnectionPool(host='www.derinport.com', port=443): Max retries exceeded wi",unknown
+https://www.reddit.com/r/mealtimevideos,403,HTTP 403,nbats
+https://mangadot.st,0,"ConnErr: HTTPSConnectionPool(host='mangadot.st', port=443): Max retries exceeded with url",unknown
+https://manga.st,0,"ConnErr: HTTPSConnectionPool(host='manga.st', port=443): Max retries exceeded with url: /",unknown
+https://tools.majorgeeks.com,0,Timeout,unknown
+https://animetaku.site,0,Timeout,nbats
+https://ipfscluster.io,0,"ConnErr: HTTPSConnectionPool(host='ipfscluster.io', port=443): Max retries exceeded with ",unknown
