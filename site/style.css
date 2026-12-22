@@ -20,6 +20,7 @@
 }
 
 * { box-sizing: border-box; }
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
 
 body {
   margin: 0;
@@ -106,6 +107,10 @@ main {
   color: var(--muted);
   word-break: break-all;
 }
+
+.meta-row { display:flex; gap:.5rem; flex-wrap:wrap; margin-top:.35rem; }
+.meta { font-size:.75rem; color: var(--muted); }
+.meta.domain { padding:.05rem .4rem; border:1px solid var(--border); border-radius:999px; }
 
 .empty {
   text-align: center;

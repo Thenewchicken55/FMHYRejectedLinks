@@ -55,7 +55,7 @@ else
   AFTER="2026-08-10 23:49"
 fi
 
-NOW="$(date -u +"%Y-%m-%dT%H:%M:%S")"
+NOW="$(date -u +"%Y-%m-%dT%H:%M:%SZ")"
 TIMESTAMP="$(date +"%Y%m%d_%H%M%S")"
 mkdir -p exports
 OUTPUT_HTML="exports/export_${TIMESTAMP}.html"
