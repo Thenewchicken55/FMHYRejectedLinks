@@ -4,8 +4,12 @@ https://blockbuster.sb,0,"ConnErr: HTTPSConnectionPool(host='blockbuster.sb', po
 https://ddownr.com,0,"ConnErr: HTTPSConnectionPool(host='ddownr.com', port=443): Max retries exceeded with url:",unknown,,,
 https://www.peeplookup.com,0,Timeout,nbats,,,
 https://youtubemultidownloader.net/index.html,0,"ConnErr: HTTPSConnectionPool(host='youtubemultidownloader.net', port=443): Max retries ex",unknown,,,
+https://leech.ninja,0,"SSL Error: HTTPSConnectionPool(host='leech.ninja', port=443): Max retries exceeded with url: / (Caused by SSLEr",nbats,2026-12-28T18:03:22Z,uncertain,1
+https://imraneditz.com,0,Timeout,unknown,2026-12-28T18:03:22Z,uncertain,1
 https://github.com/crackhub-dev/music-dl-bot,404,HTTP 404,unknown,,,
+https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/base64,403,HTTP 403,unknown,2026-12-28T18:03:22Z,uncertain,1
 https://fullseasonstv.com/cgi-sys/suspendedpage.cgi,0,"ConnErr: HTTPSConnectionPool(host='fullseasonstv.com', port=443): Max retries exceeded wi",nbats,,,
+https://redd.it/w2q6al,403,HTTP 403,nbats,2026-12-28T18:03:22Z,uncertain,1
 https://rpcs3.net,403,HTTP 403,nbats,,,
 https://forums.guru3d.com/threads/windows-line-based-vs-message-signaled-based-interrupts-msi-tool.378044,403,HTTP 403,nbats,,,
 https://filehostlist.miraheze.org,0,SSL Error,nbats,,,
@@ -21,24 +25,40 @@ https://www.visualcapitalist.com,403,HTTP 403,nbats,,,
 https://www.cheaterbuster.net,0,"ConnErr: HTTPSConnectionPool(host='www.cheaterbuster.com', port=443): Max retries exceede",nbats,,,
 https://github.com/cube0x0/SyscallPack,404,HTTP 404,nbats,,,
 https://play.google.com/store/apps/details?id=com.app.imgdownloader,404,HTTP 404,nbats,,,
+https://www.reddit.com/r/DreamLeaks,403,HTTP 403,nbats,2026-12-28T18:03:22Z,uncertain,1
+https://www.ancestry.com,403,HTTP 403,nbats,2026-12-28T18:03:22Z,uncertain,1
 https://startupdeck.io,0,SSL Error,nbats,,,
+https://www.courseshome.com,403,HTTP 403,nbats,2026-12-28T18:03:22Z,uncertain,1
 https://www.accuwebhosting.com/web-hosting/free-wordpress-hosting,403,HTTP 403,nbats,,,
 https://eu-frankfurt.rapidleech.gq,0,"ConnErr: HTTPSConnectionPool(host='eu-frankfurt.rapidleech.gq', port=443): Max retries ex",nbats,,,
+https://flenix.plus,401,HTTP 401,nbats,2026-12-28T18:03:22Z,uncertain,1
+https://autumn.divolt.xyz/attachments/O8SmGU4kl1hXJosJSPRh-z-VvczTL7g5mRVtxJ-QvY,0,Timeout,nbats,2026-12-28T18:03:22Z,uncertain,1
+https://cse.google.com/cse?cx=774774647a458b014,404,HTTP 404,nbats,2026-12-28T18:03:22Z,dead,1
+https://wpnode.net/free-wordpress-hosting,403,HTTP 403,nbats,2026-12-28T18:03:22Z,uncertain,1
 http://www.d1kuai.com,504,HTTP 504,nbats,,,
 http://www.cameratrace.com,404,HTTP 404,nbats,,,
 https://cringetopia.org,403,HTTP 403,nbats,,,
+https://anihub.tv,401,HTTP 401,nbats,2026-12-28T18:03:22Z,uncertain,1
+https://gombis.com,403,HTTP 403,unknown,2026-12-28T18:03:22Z,uncertain,1
 https://www.g2.com,403,HTTP 403,nbats,,,
 https://www.goatlings.com,0,"ConnErr: HTTPSConnectionPool(host='www.goatlings.com', port=443): Max retries exceeded wi",nbats,,,
 https://www.vidoevo.com,0,Timeout,nbats,,,
 https://lowendtalk.com,403,HTTP 403,nbats,,,
 https://emulation.gametechwiki.com/index.php/RPCS3,403,HTTP 403,nbats,,,
+https://citrix.com/en-in/products/citrix-hypervisor,404,HTTP 404,unknown,2026-12-28T18:03:22Z,dead,1
 https://nolt.io,403,HTTP 403,unknown,,,
+https://www.reddit.com/r/Bilibili,403,HTTP 403,nbats,2026-12-28T18:03:22Z,uncertain,1
 https://www.resemble.ai/author/voicepods,404,HTTP 404,nbats,,,
+https://alternativetoapp.com,401,HTTP 401,nbats,2026-12-28T18:03:22Z,uncertain,1
 https://www.canopy.us,0,SSL Error,unknown,,,
 https://tweaktown.com,403,HTTP 403,nbats,,,
 https://filehostlist.miraheze.org/wiki/Free_Premium_Leeches/0-9,0,SSL Error,nbats,,,
+https://www.seoptimer.com,403,HTTP 403,nbats,2026-12-28T18:03:22Z,uncertain,1
 https://greasyfork.org/en/scripts/418283-youtube-cpu-tamer,404,HTTP 404,nbats,,,
+https://www.yumpu.com,202,,nbats,2026-12-28T18:03:22Z,uncertain,1
 https://raymond.cc,0,SSL Error,nbats,,,
+https://www.justwebproxy.com,0,"ConnectionError: HTTPSConnectionPool(host='www.justwebproxy.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionErr",nbats,2026-12-28T18:03:22Z,uncertain,1
+https://www.justwebproxy.com/author/jjh508,0,"ConnectionError: HTTPSConnectionPool(host='www.justwebproxy.com', port=443): Max retries exceeded with url: /author/jjh508 (Caused by New",nbats,2026-12-28T18:03:22Z,uncertain,1
 https://smspool.net,403,HTTP 403,nbats,,,
 https://www.microsoft.com/en-us/p/awesome-tube-app-for-youtube/9nblggh69mg4,410,HTTP 410,nbats,,,
 https://www.literatureandlatte.com/affiliate-scrivener,404,HTTP 404,over,,,
@@ -46,35 +66,50 @@ https://archive.org/details/flycast-arcade-bios,404,HTTP 404,nbats,,,
 https://b.lulu.workers.dev,404,HTTP 404,unknown,,,
 https://b.jsproxy.workers.dev,404,HTTP 404,unknown,,,
 https://www.legendsworld.net,403,HTTP 403,andyforelli1988,,,
+https://www.gamewatcher.com/mods,403,HTTP 403,nbats,2026-12-28T18:03:22Z,uncertain,1
 https://noisy-tooth-2ee5.susheng.workers.dev,404,HTTP 404,unknown,,,
 https://www.microsoft.com/en-us/p/smart-utube/9ph6g1c55nxt?activetab=pivot:overviewtab,410,HTTP 410,unknown,,,
+https://romskingdom.com,0,"SSL Error: HTTPSConnectionPool(host='romskingdom.com', port=443): Max retries exceeded with url: / (Caused by S",unknown,2026-12-28T18:03:22Z,uncertain,1
 https://learnjavascript.online,0,SSL Error,nbats,,,
 https://roms-hub.com,521,HTTP 521,nbats,,,
+https://www.shodan.io,403,HTTP 403,Zanny,2026-12-28T18:03:22Z,uncertain,1
+https://romshero.com,0,"SSL Error: HTTPSConnectionPool(host='romshero.com', port=443): Max retries exceeded with url: / (Caused by SSLE",unknown,2026-12-28T18:03:22Z,uncertain,1
 https://freemovieuniverse.com,0,"ConnErr: HTTPSConnectionPool(host='freemovieuniverse.com', port=443): Max retries exceede",scar,,,
 https://freemovieuniverse.com/author/backA,0,"ConnErr: HTTPSConnectionPool(host='freemovieuniverse.com', port=443): Max retries exceede",scar,,,
 https://www.itctechnologies.io,0,"ConnErr: HTTPSConnectionPool(host='www.itctechnologies.io', port=443): Max retries exceed",nbats,,,
 https://itctechnologies.io/author/ict_school,0,"ConnErr: HTTPSConnectionPool(host='itctechnologies.io', port=443): Max retries exceeded w",nbats,,,
+https://danblee.com,403,HTTP 403,unknown,2026-12-28T18:03:22Z,uncertain,1
 https://www.flashfxp.com,403,HTTP 403,unknown,,,
 https://sabavid.ir,0,Timeout,nbats,,,
 https://filehostlist.miraheze.org/wiki/Free_Premium_Leeches/W,0,SSL Error,nbats,,,
+https://ww3.cuevana3.me,0,"SSL Error: HTTPSConnectionPool(host='ww3.cuevana3.me', port=443): Max retries exceeded with url: / (Caused by S",nbats,2026-12-28T18:03:22Z,uncertain,1
+https://www.techpowerup.com/downloads/1383/GPUTool_Community_Technology_Preview_1.html,403,HTTP 403,unknown,2026-12-28T18:03:22Z,uncertain,1
+https://romsworld.online,0,"SSL Error: HTTPSConnectionPool(host='romsworld.online', port=443): Max retries exceeded with url: / (Caused by ",unknown,2026-12-28T18:03:22Z,uncertain,1
 https://www.caduceus.ml/MEGA-INDEX,0,"ConnErr: HTTPSConnectionPool(host='www.caduceus.ml', port=443): Max retries exceeded with",nbats,,,
+http://www.storagegaga.com,0,"ConnectionError: HTTPConnectionPool(host='www.storagegaga.com', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(",unknown,2026-12-28T18:03:22Z,uncertain,1
 https://gengo.com/author/gengomarketing,404,HTTP 404,nbats,,,
 https://www.schneier.com,403,HTTP 403,nbats,,,
 https://github.com/TheCaduceus/MEGA-INDEX,404,HTTP 404,nbats,,,
 https://plagiarismcheck.org,0,"ConnErr: HTTPSConnectionPool(host='plagiarismcheck.org', port=443): Max retries exceeded ",nbats,,,
+https://morefps.net,0,Timeout,andyforelli1988,2026-12-28T18:03:22Z,uncertain,1
 https://www.mooc-list.com,403,HTTP 403,nbats,,,
 https://gru.gq,0,"ConnErr: HTTPSConnectionPool(host='gru.gq', port=443): Max retries exceeded with url: / (",nbats,,,
 https://podtail.com,403,HTTP 403,unknown,,,
 https://emulation.gametechwiki.com/index.php/Delta,403,HTTP 403,nbats,,,
 https://temp-number.org,403,HTTP 403,nbats,,,
+https://www.lastwatchdog.com,0,Timeout,nbats,2026-12-28T18:03:22Z,uncertain,1
+https://www.519.best,0,"SSL Error: HTTPSConnectionPool(host='www.519.best', port=443): Max retries exceeded with url: / (Caused by SSLE",nbats,2026-12-28T18:04:49Z,uncertain,1
 https://www.privatehd.xyz,0,"ConnErr: HTTPSConnectionPool(host='www.privatehd.xyz', port=443): Max retries exceeded wi",nbats,,,
 https://archive.ph/ujldn#selection-5033.0-5565.0,429,HTTP 429,nbats,,,
 https://kandi.openweaver.com/javascript/lulzsun/blitz-app-adblock#Summary,0,SSL Error,andyforelli1988,,,
+https://blog.erratasec.com,429,HTTP 429,nbats,2026-12-28T18:04:49Z,uncertain,1
 https://knowem.com,0,"ConnErr: HTTPSConnectionPool(host='knowem.com', port=443): Max retries exceeded with url:",zinklog,,,
+https://www.onesearch.com,500,HTTP 500,unknown,2026-12-28T18:04:49Z,uncertain,1
 https://9tsu.me,0,"ConnErr: HTTPSConnectionPool(host='9tsu.me', port=443): Max retries exceeded with url: / ",nbats,,,
 https://citra-emu.org/wiki/aes-keys,404,HTTP 404,nbats,,,
 https://www.oldestsearch.com,0,"ConnErr: HTTPSConnectionPool(host='www.oldestsearch.com', port=443): Max retries exceeded",nbats,,,
 https://excelformulabot.com,0,SSL Error,nbats,,,
+https://www.dripdrop.live,0,"ConnectionError: HTTPSConnectionPool(host='www.dripdrop.live', port=443): Max retries exceeded with url: / (Caused by NameResolutionError",andyforelli1988,2026-12-28T18:04:49Z,uncertain,1
 https://putlocker5movies,0,"ConnErr: HTTPSConnectionPool(host='putlocker5movies', port=443): Max retries exceeded wit",nbats,,,
 https://ww1.123moviehds.com,0,"ConnErr: HTTPSConnectionPool(host='ww1.123moviehds.com', port=443): Max retries exceeded ",nbats,,,
 https://wwv.la123movies.com,0,"ConnErr: HTTPSConnectionPool(host='wwv.la123movies.com', port=443): Max retries exceeded ",nbats,,,
@@ -83,12 +118,14 @@ https://wv.la123movies.org,0,"ConnErr: HTTPSConnectionPool(host='wv.la123movies.
 https://movies123.id,0,"ConnErr: HTTPSConnectionPool(host='movies123.id', port=443): Max retries exceeded with ur",nbats,,,
 https://ketabkoo.com,0,Timeout,nbats,,,
 https://www.zee5.com/global/movies,403,HTTP 403,nbats,,,
+https://www.markspcsolution.com,429,HTTP 429,nbats,2026-12-28T18:04:49Z,uncertain,1
 http://frequence.u-bourgogne.fr:8081/dijon_radio_campus_presse,0,"ConnErr: HTTPConnectionPool(host='frequence.u-bourgogne.fr', port=8081): Max retries exce",nbats,,,
 https://medusa.teodesian.net/docs,404,HTTP 404,nbats,,,
 https://www.premierplusembroidery.com,0,Timeout,nbats,,,
 https://checkusernames.com,0,Timeout,zinklog,,,
 https://www.repairclinic.com,403,HTTP 403,unknown,,,
 https://eggns.wordpress.com,403,HTTP 403,nbats,,,
+https://www.tinglado.net/tic,0,"ConnectionError: HTTPSConnectionPool(host='www.tinglado.net', port=443): Max retries exceeded with url: /tic (Caused by NameResolutionErr",nbats,2026-12-28T18:04:49Z,uncertain,1
 https://emulation.gametechwiki.com/index.php/Egg_NS,403,HTTP 403,nbats,,,
 https://emulation.gametechwiki.com/index.php/Skyline,403,HTTP 403,nbats,,,
 https://play.google.com/store/apps/details?id=com.onlineceo.teleplayhd,404,HTTP 404,nbats,,,
@@ -101,55 +138,91 @@ https://www.filmdoo.com,0,Timeout,unknown,,,
 https://movieszonebd.com,0,"ConnErr: HTTPSConnectionPool(host='movieszonebd.com', port=443): Max retries exceeded wit",nbats,,,
 https://onlineflix.in,0,"ConnErr: HTTPSConnectionPool(host='onlineflix.in', port=443): Max retries exceeded with u",nbats,,,
 https://www.moonray.game,404,HTTP 404,nbats,,,
+https://www.luis2019.com/p/licencias.html,0,"ConnectionError: HTTPSConnectionPool(host='www.luis2019.com', port=443): Max retries exceeded with url: /p/licencias.html (Caused by NewC",nbats,2026-12-28T18:04:49Z,uncertain,1
 https://www.liveabout.com,403,HTTP 403,andyforelli1988,,,
+https://empire-streaming.co,0,"SSL Error: HTTPSConnectionPool(host='empire-streaming.co', port=443): Max retries exceeded with url: / (Caused ",nbats,2026-12-28T18:04:49Z,uncertain,1
 http://paginas.faed.udesc.br/guilherme,0,Timeout,nbats,,,
 http://pilimi.org,0,"ConnErr: HTTPSConnectionPool(host='annas-archive.org', port=443): Max retries exceeded wi",nbats,,,
 https://nightosphere.net/all-shows,404,HTTP 404,nbats,,,
 https://copincomics.com,0,SSL Error,unknown,,,
+https://ozulscans.com,0,"SSL Error: HTTPSConnectionPool(host='ozulscans.com', port=443): Max retries exceeded with url: / (Caused by SSL",unknown,2026-12-28T18:04:49Z,uncertain,1
 https://retro5.net,0,"ConnErr: HTTPSConnectionPool(host='retro5.net', port=443): Max retries exceeded with url:",unknown,,,
 http://bork.informatik.uni-erlangen.de/CCC,0,Timeout,nbats,,,
 https://www.getmailet.com,530,HTTP 530,nbats,,,
 https://embedy.cc,0,"ConnErr: HTTPSConnectionPool(host='embedy.cc', port=443): Max retries exceeded with url: ",unknown,,,
+https://www.cocomanga.com,0,"ConnectionError: HTTPSConnectionPool(host='www.cocomanga.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError",nbats,2026-12-28T18:04:49Z,uncertain,1
 https://xo.ljt.cc,0,SSL Error,zinklog,,,
 https://archive.sundby.com/retro,0,"ConnErr: HTTPSConnectionPool(host='archive.sundby.com', port=443): Max retries exceeded w",zinklog,,,
+https://redd.it/ns1kd,403,HTTP 403,zinklog,2026-12-28T18:04:49Z,uncertain,1
 https://forum.mobilism.me/search.php?keywords=Android+hidden+settings&amp;terms=all&amp;author=&amp;sc=1&amp;sf=titleonly&amp;sr=topics&amp;sk=t&amp;sd=d&amp;st=0&amp;ch=300&amp;t=0&amp;submit=Search,403,HTTP 403,resistance,,,
+https://redd.it/nsb38,403,HTTP 403,zinklog,2026-12-28T18:04:49Z,uncertain,1
 https://prodesigntools.com,403,HTTP 403,nbats,,,
 http://www.use-esdf.org,0,Timeout,Zanny,,,
 https://play.ad-auris.com,0,"ConnErr: HTTPSConnectionPool(host='play.ad-auris.com', port=443): Max retries exceeded wi",nbats,,,
 https://mygully.com,403,HTTP 403,nbats,,,
 https://archive.org/details/AdobePhotoshopCS613.0Final_201703,404,HTTP 404,unknown,,,
+https://reddit.com/r/megahosting,403,HTTP 403,nbats,2026-12-28T18:04:49Z,uncertain,1
 https://www.akameria.org,0,"ConnErr: HTTPSConnectionPool(host='www.akameria.org', port=443): Max retries exceeded wit",nbats,,,
 https://krosskomics.com,0,"ConnErr: HTTPSConnectionPool(host='krosskomics.com', port=443): Max retries exceeded with",nbats,,,
 http://game-oldies.com,0,"ConnErr: HTTPConnectionPool(host='game-oldies.com', port=80): Max retries exceeded with u",nbats,,,
 https://golden-manga.com,0,"ConnErr: HTTPSConnectionPool(host='golden-manga.com', port=443): Max retries exceeded wit",nbats,,,
 https://anime24.pl,0,"ConnErr: HTTPSConnectionPool(host='anime24.pl', port=443): Max retries exceeded with url:",unknown,,,
+https://www.reddit.com/r/Piracy/comments/tj38r4/music_and_anime_scraper,403,HTTP 403,scar,2026-12-28T18:04:49Z,uncertain,1
+https://apkcombo.com/ps-ps2-psp/mobi.android.superqrcode,403,HTTP 403,nbats,2026-12-28T18:04:49Z,uncertain,1
 https://play.google.com/store/apps/details?id=com.cloudGamingZone.app,404,HTTP 404,nbats,,,
 https://camonlight.com,0,"ConnErr: HTTPSConnectionPool(host='camonlight.com', port=443): Max retries exceeded with ",nbats,,,
+https://amanvpn.com,0,"SSL Error: HTTPSConnectionPool(host='amanvpn.com', port=443): Max retries exceeded with url: / (Caused by SSLEr",nbats,2026-12-28T18:04:49Z,uncertain,1
 https://ps1games.online,0,"ConnErr: HTTPSConnectionPool(host='ps1games.online', port=443): Max retries exceeded with",nbats,,,
+https://www.reddit.com/r/Piracy/comments/x66rz2/psa_vstorrent_fl_studio_contains_malware,403,HTTP 403,Pancakes,2026-12-28T18:04:49Z,uncertain,1
+https://pepe-is.life,0,Timeout,:3 Omi chan 💎,2026-12-28T18:04:49Z,uncertain,1
 https://www.pond5.com,403,HTTP 403,nbats,,,
 https://163.172.97.48,0,Timeout,zinklog,,,
 https://botw.org,403,HTTP 403,nbats,,,
+https://freenetdownload.com,0,"SSL Error: HTTPSConnectionPool(host='freenetdownload.com', port=443): Max retries exceeded with url: / (Caused ",nbats,2026-12-28T18:04:49Z,uncertain,1
+https://cinematek.be,0,"ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",nbats,2026-12-28T18:04:49Z,uncertain,1
+https://Torrentdb.net,0,Timeout,nbats,2026-12-28T18:04:49Z,uncertain,1
+https://torrentdb.net,0,Timeout,nbats,2026-12-28T18:04:49Z,uncertain,1
 https://prokeyspc.com,0,"ConnErr: HTTPSConnectionPool(host='prokeyspc.com', port=443): Max retries exceeded with u",unknown,,,
 https://cracksarena.com,0,"ConnErr: HTTPSConnectionPool(host='cracksarena.com', port=443): Max retries exceeded with",nbats,,,
+https://kablistore.com,0,"ConnectionError: HTTPSConnectionPool(host='kablistore.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""H",nbats,2026-12-28T18:04:49Z,uncertain,1
+https://autumn.divolt.xyz/attachments/a49RKpUW8IQPDad3GvkBH_vQvPs4k8b96gZjRi81nX,0,Timeout,nbats,2026-12-28T18:04:49Z,uncertain,1
+https://wapzola.com,0,"ConnectionError: HTTPSConnectionPool(host='wapzola.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPS",nbats,2026-12-28T18:04:49Z,uncertain,1
+https://www.europe4health.com,403,HTTP 403,nbats,2026-12-28T18:04:49Z,uncertain,1
 https://apkslab.com,0,"ConnErr: HTTPSConnectionPool(host='apkslab.com', port=443): Max retries exceeded with url",unknown,,,
 https://multifoxtheme.com/author/dtverve,0,Timeout,unknown,,,
+https://redd.it/wcamlt,403,HTTP 403,nbats,2026-12-28T18:04:49Z,uncertain,1
 https://multifoxtheme.com,0,Timeout,unknown,,,
+https://www.youtube.com/watch?v=q6TY-nBkxqY,429,HTTP 429,nbats,2026-12-28T18:04:49Z,uncertain,1
 https://softprober.com,0,"ConnErr: HTTPSConnectionPool(host='softprober.com', port=443): Max retries exceeded with ",nbats,,,
 https://sksusha8853.github.io/leetcode/index.html,404,HTTP 404,unknown,,,
 https://www.downloadpcgames88.com,0,"ConnErr: HTTPSConnectionPool(host='www.downloadpcgames88.com', port=443): Max retries exc",nbats,,,
+https://www.ratepunk.com,429,HTTP 429,nbats,2026-12-28T18:04:49Z,uncertain,1
+https://autumn.divolt.xyz/attachments/8RVchCZphcEoEQQrfk2DrCcgKyR3vmGm50YlnWL9X6,0,Timeout,nbats,2026-12-28T18:04:49Z,uncertain,1
 https://en.baixe.net,0,"ConnErr: HTTPSConnectionPool(host='en.baixe.net', port=443): Max retries exceeded with ur",nbats,,,
+https://hdencode.com,403,HTTP 403,nbats,2026-12-28T18:04:49Z,uncertain,1
+https://autumn.divolt.xyz/attachments/vriU75lRbswf__vQh0zK3wfbUGk4F2UZW7Ezjerdte,0,Timeout,nbats,2026-12-28T18:04:49Z,uncertain,1
 https://batgioistudio.com,0,"ConnErr: HTTPSConnectionPool(host='batgioistudio.com', port=443): Max retries exceeded wi",unknown,,,
 https://www.scam-detector.com,403,HTTP 403,nbats,,,
+https://android-top.com,0,Timeout,nbats,2026-12-28T18:04:49Z,uncertain,1
 https://www.playnware.com,526,HTTP 526,unknown,,,
 https://share1blog.com,444,HTTP 444,unknown,,,
+https://moddingunited.xyz/test,0,"SSL Error: HTTPSConnectionPool(host='moddingunited.xyz', port=443): Max retries exceeded with url: /test (Cause",unknown,2026-12-28T18:04:49Z,uncertain,1
+https://moddingunited.xyz/author/moddingunited,0,"SSL Error: HTTPSConnectionPool(host='moddingunited.xyz', port=443): Max retries exceeded with url: /author/modd",unknown,2026-12-28T18:04:49Z,uncertain,1
+https://i-loadzone.com,403,HTTP 403,nbats,2026-12-28T18:04:49Z,uncertain,1
 https://drive.google.com/file/d/1Dn1AZTSljG1iNFvPzqHwHHSDORElcIGl/edit,404,HTTP 404,unknown,,,
 https://vcb-s.com/archives/7594,403,HTTP 403,nbats,,,
 http://www.asc-csa.gc.ca/eng/astronomy/auroramax/default.asp,0,"ConnErr: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",nbats,,,
+https://filehorse.com,403,HTTP 403,nbats,2026-12-28T18:04:49Z,uncertain,1
 https://apkangry.com,403,HTTP 403,nbats,,,
 https://www.gamerroof.com/author/sakafa,410,HTTP 410,rek,,,
+https://autumn.divolt.xyz/attachments/MtPX6SkxnZDlYXiHK2_J6nSxvLO3K41r0bKQ4hH-nA,0,Timeout,nbats,2026-12-28T18:04:49Z,uncertain,1
+https://hd4k.stream,0,"ConnectionError: HTTPSConnectionPool(host='hd4k.stream', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTP",nbats,2026-12-28T18:04:49Z,uncertain,1
 https://ugtechmag.com/download-tm-whatsapp-apk,0,SSL Error,nbats,,,
+https://sadeemapk.com,0,"SSL Error: HTTPSConnectionPool(host='sadeemapk.com', port=443): Max retries exceeded with url: / (Caused by SSL",nbats,2026-12-28T18:06:22Z,uncertain,1
 https://paidapkfree.net,0,"ConnErr: HTTPSConnectionPool(host='paidapkfree.net', port=443): Max retries exceeded with",Zarch,,,
 https://codepen.io/oliviale/full/moLrBq,403,HTTP 403,nbats,,,
+https://www.newscon.net/downloader,0,"SSL Error: HTTPSConnectionPool(host='www.newscon.net', port=443): Max retries exceeded with url: /downloader (C",Jameschange,2026-12-28T18:06:22Z,uncertain,1
+https://www.youtube.com/watch?v=ru4GPbIVAKE,429,HTTP 429,unknown,2026-12-28T18:06:22Z,uncertain,1
 https://apkvalid.com,0,"ConnErr: HTTPSConnectionPool(host='apkvalid.com', port=443): Max retries exceeded with ur",Zarch,,,
 https://codepen.io/garrettbear/pen/JzMmqg,403,HTTP 403,nbats,,,
 http://www.cogandgalley.com,403,HTTP 403,nbats,,,
@@ -165,126 +238,200 @@ https://aostv.app,0,"ConnErr: HTTPSConnectionPool(host='aostv.app', port=443): M
 https://auroswords.com/hic-sunt-dracones,403,HTTP 403,nbats,,,
 https://televisiongratisenvivo.com,0,SSL Error,nbats,,,
 https://red-bits.com,0,"ConnErr: HTTPSConnectionPool(host='red-bits.com', port=443): Max retries exceeded with ur",unknown,,,
+https://mob.org,403,HTTP 403,zinklog,2026-12-28T18:06:22Z,uncertain,1
 https://digitalscholar.in/author/dscholar,0,"ConnErr: HTTPSConnectionPool(host='digitalscholar.in', port=443): Max retries exceeded wi",unknown,,,
 https://bunko.design,0,"ConnErr: HTTPSConnectionPool(host='bunko.design', port=443): Max retries exceeded with ur",unknown,,,
 http://xtorx.com,500,HTTP 500,unknown,,,
+https://autumn.divolt.xyz/attachments/1sseWMQ2Kw0UFC18EC1FpsdEUF8Axce4gl17Nl4zcd,0,Timeout,nbats,2026-12-28T18:06:22Z,uncertain,1
+http://sms.zrc-sazu.si/index.htm,0,Timeout,unknown,2026-12-28T18:06:22Z,uncertain,1
+https://torrse-torrent-search-engine.en.softonic.com/android,412,HTTP 412,nbats,2026-12-28T18:06:22Z,dead,1
 http://www.90scomics.com,0,"ConnErr: HTTPConnectionPool(host='www.90scomics.com', port=80): Max retries exceeded with",nbats,,,
 http://fileserver.ebox.live,0,Timeout,nbats,,,
+https://www.youtube.com/watch?v=ru4GPbIVAKE&amp;feature=youtu.be,429,HTTP 429,unknown,2026-12-28T18:06:22Z,uncertain,1
 https://televisiongratisenvivo.com/author/somosvip,0,SSL Error,nbats,,,
+https://www.gamerroof.com,403,HTTP 403,rek,2026-12-28T18:06:22Z,uncertain,1
 https://www.androidout.com,403,HTTP 403,nbats,,,
+https://apknerd.com,403,HTTP 403,nbats,2026-12-28T18:06:22Z,uncertain,1
 https://www.jwz.org,0,"ConnErr: HTTPSConnectionPool(host='www.jwz.org', port=443): Max retries exceeded with url",unknown,,,
 https://www.fileplanet.com,403,HTTP 403,unknown,,,
 https://android-apksfree.com,0,"ConnErr: HTTPSConnectionPool(host='android-apksfree.com', port=443): Max retries exceeded",unknown,,,
+https://napkforpc.com,502,HTTP 502,unknown,2026-12-28T18:06:22Z,uncertain,1
+https://www.youtube.com/watch?v=oxjt_,429,HTTP 429,unknown,2026-12-28T18:06:22Z,uncertain,1
 https://codesandbox.io/s/zk15o120xl,403,HTTP 403,nbats,,,
 https://www.their.tube,0,SSL Error,nbats,,,
 https://apksafety.com,403,HTTP 403,Zarch,,,
 https://web.ibomma.icu,0,"ConnErr: HTTPSConnectionPool(host='web.ibomma.icu', port=443): Max retries exceeded with ",nbats,,,
 https://www.smarthomebeginner.com,403,HTTP 403,nbats,,,
+https://tricksnation.com,0,Timeout,nbats,2026-12-28T18:06:22Z,uncertain,1
+https://apksharp.com,0,"ConnectionError: HTTPSConnectionPool(host='apksharp.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTT",unknown,2026-12-28T18:06:22Z,uncertain,1
 https://www.hd-spain.com,0,Timeout,nbats,,,
 https://www.jacobonline.net,0,"ConnErr: HTTPSConnectionPool(host='www.jacobonline.net', port=443): Max retries exceeded ",nbats,,,
 https://www.flyingdog.de/sd/en,404,HTTP 404,nbats,,,
 https://github.com/fn2006/PollyMC,404,HTTP 404,nbats,,,
 https://www.lovelyd.shukuya.com/index.php,0,"ConnErr: HTTPSConnectionPool(host='www.lovelyd.shukuya.com', port=443): Max retries excee",nbats,,,
 https://custom-roms.com,0,Timeout,nbats,,,
+https://razorback95.com,0,Timeout,unknown,2026-12-28T18:06:22Z,uncertain,1
 https://tyronesgames.com,500,HTTP 500,nbats,,,
 https://www.redgregory.com/free-notion-templates,404,HTTP 404,nbats,,,
+https://autumn.divolt.xyz/attachments/is6aMhqq5Mm4H2Adx3-Xa-o4x4HtZsy0TVMcrfMuy4,0,Timeout,nbats,2026-12-28T18:06:22Z,uncertain,1
 https://notionpages.com,404,HTTP 404,nbats,,,
+https://www.reddit.com/r/Piracy/comments/xpnvjv/psa_guide_to_find_books_online,403,HTTP 403,nbats,2026-12-28T18:06:22Z,uncertain,1
+https://www.reddit.com/r/Piracy/wiki/megathread/software_downloads,403,HTTP 403,AndyForelliLC,2026-12-28T18:06:22Z,uncertain,1
+https://apkmodsapp.com,0,"SSL Error: HTTPSConnectionPool(host='apkmodsapp.com', port=443): Max retries exceeded with url: / (Caused by SS",nbats,2026-12-28T18:06:22Z,uncertain,1
 https://www.100modapk.com,0,"ConnErr: HTTPSConnectionPool(host='www.100modapk.com', port=443): Max retries exceeded wi",nbats,,,
 https://phenaki.video,0,"ConnErr: HTTPSConnectionPool(host='phenaki.video', port=443): Max retries exceeded with u",nbats,,,
 https://www.apk4now.com,404,HTTP 404,nbats,,,
+https://nxmac.com,0,"SSL Error: HTTPSConnectionPool(host='nxmac.com', port=443): Max retries exceeded with url: / (Caused by SSLErro",nbats,2026-12-28T18:06:22Z,uncertain,1
+https://apkprofit.com,0,"ConnectionError: HTTPSConnectionPool(host='apkprofit.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HT",nbats,2026-12-28T18:06:22Z,uncertain,1
+https://gameslay.net,403,HTTP 403,nbats,2026-12-28T18:06:22Z,uncertain,1
 https://help.kustom.rocks/s1-general/knowledgebase/c9-downloads,404,HTTP 404,nbats,,,
 https://rad-ai.charite.de/spa,0,"ConnErr: HTTPSConnectionPool(host='rad-ai.charite.de', port=443): Max retries exceeded wi",unknown,,,
+https://redd.it/m0jfrr,403,HTTP 403,nbats,2026-12-28T18:06:22Z,uncertain,1
 https://apkrey.com,0,"ConnErr: HTTPSConnectionPool(host='apkrey.com', port=443): Max retries exceeded with url:",Zarch,,,
 https://apkrey.com/author/adminapkrey-com,0,"ConnErr: HTTPSConnectionPool(host='apkrey.com', port=443): Max retries exceeded with url:",Zarch,,,
 https://fasrground836.weebly.com,404,HTTP 404,nbats,,,
 https://www.autohotkey.com/board/topic/94619-ahk-l-screen-reader-a-tool-to-get-text-anywhere/#entry596215,403,HTTP 403,nbats,,,
 https://www.mindtools.com/blog/offers/?author=108,403,HTTP 403,unknown,,,
 https://sourceforge.net/projects/fmd,403,HTTP 403,zinklog,,,
+https://autumn.divolt.xyz/attachments/CrAjtM7X1iS4_nqQdcEnshQoaMEydyDntclynvAVth,0,Timeout,unknown,2026-12-28T18:06:22Z,uncertain,1
+https://freegameshub.co,0,"ConnectionError: HTTPSConnectionPool(host='freegameshub.co', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""",nbats,2026-12-28T18:06:22Z,uncertain,1
 https://sourceforge.net/projects/newfmd,403,HTTP 403,unknown,,,
 https://libreedit.github.io/LibreEdit,404,HTTP 404,unknown,,,
 https://sf.net/p/fmd,403,HTTP 403,unknown,,,
+https://autumn.divolt.xyz/attachments/SIfnKAFjj83NQVBo2Qon6zgBeBWr11WWyW59QbLWH7,0,Timeout,nbats,2026-12-28T18:06:22Z,uncertain,1
 https://play.google.com/store/apps/details?id=song.downloader.spotifysongsdownloader&amp;hl=en&amp;gl=US,404,HTTP 404,nbats,,,
+https://www.reddit.com/r/mangadex/comments/mafhtl/scanlation_sites_megathread,403,HTTP 403,unknown,2026-12-28T18:06:22Z,uncertain,1
 https://apkcombo.com/zh/titanium-tv/com.titanium.tv4k.movie.app.v2021,410,HTTP 410,zinklog,,,
+https://old.reddit.com/r/Minecraft/comments/lg7qk1/scalacube_is_a_scam,403,HTTP 403,nbats,2026-12-28T18:06:22Z,uncertain,1
 https://titaniumtv-app.com/author/edgar,404,HTTP 404,AndyForelliLC,,,
 https://haxnode.net,403,HTTP 403,unknown,,,
+https://titaniumtv-app.com,0,Timeout,AndyForelliLC,2026-12-28T18:06:22Z,uncertain,1
 https://www.gamerbone.com,0,"ConnErr: HTTPSConnectionPool(host='www.gamerbone.com', port=443): Max retries exceeded wi",unknown,,,
 https://udevstudio.com,403,HTTP 403,nbats,,,
 https://www.gamerbone.com/category/android-news,0,"ConnErr: HTTPSConnectionPool(host='www.gamerbone.com', port=443): Max retries exceeded wi",unknown,,,
+https://www.therconline.com,0,"ConnectionError: HTTPSConnectionPool(host='www.therconline.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionErr",nbats,2026-12-28T18:06:22Z,uncertain,1
+https://pesgames.com,0,"ConnectionError: HTTPSConnectionPool(host='pesgames.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTP",nbats,2026-12-28T18:06:22Z,uncertain,1
 https://fewcurated.com,0,"ConnErr: HTTPSConnectionPool(host='fewcurated.com', port=443): Max retries exceeded with ",unknown,,,
+https://hindiurdugaming.com,0,"ConnectionError: HTTPSConnectionPool(host='hindiurdugaming.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionErro",unknown,2026-12-28T18:06:22Z,uncertain,1
+https://www.reddit.com/r/androidapps/comments/x40vy0/what_are_the_github_repo_you_are_intrested_about/?utm_medium=android_app&amp;utm_source=share,403,HTTP 403,nbats,2026-12-28T18:06:22Z,uncertain,1
 https://greasyfork.org/en/scripts/448419-somuchqol,404,HTTP 404,nbats,,,
+https://autumn.divolt.xyz/attachments/R9Q4T7VuXNnP05nmJOsoosBPXvixjJL-HVsDRRRbwL,0,Timeout,nbats,2026-12-28T18:06:22Z,uncertain,1
 https://www.libhunt.com/r/spotify-downloader,403,HTTP 403,nbats,,,
+https://autumn.divolt.xyz/attachments/yV6FsAncFhtNKaNl2xYzSYtCeqQA9f0hgzIbi5XZ6T,0,Timeout,nbats,2026-12-28T18:06:22Z,uncertain,1
 https://1.flac-album.com,0,"ConnErr: HTTPSConnectionPool(host='1.flac-album.com', port=443): Max retries exceeded wit",unknown,,,
 https://zety.com,0,Timeout,unknown,,,
 https://www.amp-what.com/unicode,404,HTTP 404,Kiwi Kitten,,,
+https://www.reddit.com/r/Freenookbooks,403,HTTP 403,zinklog,2026-12-28T18:07:50Z,uncertain,1
 https://codeberg.org/avalos/barinsta,403,HTTP 403,zinklog,,,
 https://cloudapks.com,0,Timeout,nbats,,,
+https://www.reddit.com/r/losslessrips,403,HTTP 403,zinklog,2026-12-28T18:07:50Z,uncertain,1
 https://www.toptal.com,403,HTTP 403,zinklog,,,
 https://www.programmableweb.com,0,SSL Error,zinklog,,,
 https://searchlossless.com,403,HTTP 403,unknown,,,
 https://sailorvgame.org,0,SSL Error,unknown,,,
+https://www.wealthsimple.com/en-ca/tax,403,HTTP 403,nbats,2026-12-28T18:07:50Z,uncertain,1
 https://sailorvgame.org/author/bettermanx13306747,0,SSL Error,unknown,,,
 https://play.google.com/store/apps/details?id=com.gmail.heagoo.apkeditor.parser,404,HTTP 404,unknown,,,
 https://rvdm5wlb3t4qaqkljs4ya545x6mh77wegdhu7t6iz6emh3f47u3sydyd.onion,0,ConnErr: HTTPSConnectionPool(host='rvdm5wlb3t4qaqkljs4ya545x6mh77wegdhu7t6iz6emh3f47u3syd,zinklog,,,
+https://www.dizibox.tv,403,HTTP 403,nbats,2026-12-28T18:07:50Z,uncertain,1
+http://living-in-the-past.com,521,HTTP 521,nbats,2026-12-28T18:07:50Z,uncertain,1
 https://popsy.co,530,HTTP 530,nbats,,,
+https://www.dizibox.tv/author/smyrna,403,HTTP 403,nbats,2026-12-28T18:07:50Z,uncertain,1
 https://astian.org/en/home-english,404,HTTP 404,unknown,,,
 http://6streams.tv,0,"ConnErr: HTTPConnectionPool(host='6streams.tv', port=80): Max retries exceeded with url: ",zinklog,,,
 https://redditz.soccerstreamlinks.com,0,"ConnErr: HTTPSConnectionPool(host='redditz.soccerstreamlinks.com', port=443): Max retries",unknown,,,
 https://ssl.greensta.de/author/irmela,404,HTTP 404,nbats,,,
+http://my3.mylivecricket.cc,401,HTTP 401,zinklog,2026-12-28T18:07:50Z,uncertain,1
 https://jiotv.cf,0,"ConnErr: HTTPSConnectionPool(host='jiotv.cf', port=443): Max retries exceeded with url: /",zinklog,,,
 https://reedit.soccerstreams.net,0,SSL Error,zinklog,,,
 https://funkytorrents.com/signup.php,0,SSL Error,nbats,,,
+https://techgara.com,0,"SSL Error: HTTPSConnectionPool(host='techgara.com', port=443): Max retries exceeded with url: / (Caused by SSLE",unknown,2026-12-28T18:07:50Z,uncertain,1
 https://stackbrowser.com/blog/discord-tips-and-tricks,404,HTTP 404,nbats,,,
+https://www.reddit.com/r/prettyusefulwebsites,403,HTTP 403,nbats,2026-12-28T18:07:50Z,uncertain,1
 https://app.datastation.multiprocess.io,0,"ConnErr: HTTPSConnectionPool(host='app.datastation.multiprocess.io', port=443): Max retri",nbats,,,
 https://github.com/HomeOfVapourSynthEvolution/VapourSynth-RIFE-ncnn-Vulkan,404,HTTP 404,nbats,,,
 https://lightning-poker.com,403,HTTP 403,nbats,,,
 https://pslides.com,0,Timeout,nbats,,,
 https://tvlog.org,0,"ConnErr: HTTPSConnectionPool(host='tvlog.org', port=443): Max retries exceeded with url: ",BabaYaga,,,
 https://www.cinemaforgotten.com,0,SSL Error,nbats,,,
+https://fsmonitor.com,0,"ConnectionError: HTTPSConnectionPool(host='fsmonitor.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(""HTT",nbats,2026-12-28T18:07:50Z,uncertain,1
+https://candid.technology/author/admin,403,HTTP 403,nbats,2026-12-28T18:07:50Z,uncertain,1
 https://musicforum.club,0,"ConnErr: HTTPSConnectionPool(host='musicforum.club', port=443): Max retries exceeded with",unknown,,,
 https://declutter.top,0,"ConnErr: HTTPSConnectionPool(host='declutter.top', port=443): Max retries exceeded with u",nbats,,,
+https://softscracked.com,0,"ConnectionError: HTTPSConnectionPool(host='softscracked.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(",unknown,2026-12-28T18:07:50Z,uncertain,1
 https://filehostlist.miraheze.org/wiki/Free_Premium_Leeches/U,0,SSL Error,nbats,,,
 https://www.usagoals.video,0,SSL Error,unknown,,,
+https://candid.technology,403,HTTP 403,nbats,2026-12-28T18:07:50Z,uncertain,1
 https://www.siliconera.com,403,HTTP 403,nbats,,,
 https://leechpremium.net,403,HTTP 403,BabaYaga,,,
 https://www.siliconera.com/author/niero,403,HTTP 403,nbats,,,
 https://emulation.gametechwiki.com/index.php/Arcade_emulators,403,HTTP 403,nbats,,,
 https://tweepi.com,0,"ConnErr: HTTPSConnectionPool(host='tweepi.com', port=443): Max retries exceeded with url:",nbats,,,
 https://web.mkvflix.xyz,0,SSL Error,nbats,,,
+https://www.mentionlytics.com,202,,unknown,2026-12-28T18:07:50Z,uncertain,1
+https://redd.it/y5m4qq,403,HTTP 403,nbats,2026-12-28T18:07:50Z,uncertain,1
+https://autumn.divolt.xyz/attachments/AoTxZLdRgNnjkx6P-h4J02xB8FNAjLMLOS_JO0c8WA,0,Timeout,nbats,2026-12-28T18:07:50Z,uncertain,1
 https://play.google.com/store/apps/details?id=com.trustedapp.photo.video.recovery,404,HTTP 404,nbats,,,
+https://autumn.divolt.xyz/attachments/z7x3jr2KMEpq27KhNZQSYBTSuFGKoUfWxxKyREpH8a,0,Timeout,unknown,2026-12-28T18:07:50Z,uncertain,1
+https://www.moviesbeast.com,0,Timeout,nbats,2026-12-28T18:07:50Z,uncertain,1
+https://autumn.divolt.xyz/attachments/Fp1lRSDke4d8hjXXBcqZEoaU7H2PFDObDznaF_paZ9,0,Timeout,nbats,2026-12-28T18:07:50Z,uncertain,1
+https://www.reddit.com/r/moddedandroidapps,403,HTTP 403,nbats,2026-12-28T18:07:50Z,uncertain,1
 https://play.google.com/store/apps/details?id=com.wifism.artaccess,404,HTTP 404,nbats,,,
 https://filmbaze.com/author/filmbaze,0,"ConnErr: HTTPSConnectionPool(host='filmbaze.com', port=443): Max retries exceeded with ur",nbats,,,
 https://filmbaze.com,0,"ConnErr: HTTPSConnectionPool(host='filmbaze.com', port=443): Max retries exceeded with ur",nbats,,,
+https://www.reddit.com/r/GoogleColabNotebooks,403,HTTP 403,unknown,2026-12-28T18:07:50Z,uncertain,1
 https://award-vpn.com/author/award-vpn,404,HTTP 404,unknown,,,
 https://retrofunblog.blogspot.com,404,HTTP 404,nbats,,,
+https://www.reddit.com/r/GoogleColab,403,HTTP 403,nbats,2026-12-28T18:07:50Z,uncertain,1
 https://mlwbd.services,0,"ConnErr: HTTPSConnectionPool(host='mlwbd.services', port=443): Max retries exceeded with ",nbats,,,
 https://beerlife.com/membership-account/membership-checkout,0,SSL Error,nbats,,,
 https://jetsxfactor.com/jet-x-membership/membership-checkout,403,HTTP 403,nbats,,,
 https://mediabiasfactcheck.com/membership-account/membership-checkout,403,HTTP 403,nbats,,,
+https://crast.net,0,Timeout,nbats,2026-12-28T18:07:50Z,uncertain,1
 https://lotterygoto.com/membership-account/membership-checkout,0,SSL Error,nbats,,,
 https://curiouslittleplayhouse.com/membership-account/membership-checkout,404,HTTP 404,nbats,,,
+https://graphicalo.com/membership-account/membership-checkout,0,Timeout,nbats,2026-12-28T18:07:50Z,uncertain,1
 https://suehorviotran.tistory.com,404,HTTP 404,nbats,,,
 https://www.informatique-mania.com/en,404,HTTP 404,nbats,,,
+https://crast.net/how-to,0,Timeout,AndyForelliLC,2026-12-28T18:07:50Z,uncertain,1
 https://play.google.com/store/apps/details?id=mobisocial.arcade,404,HTTP 404,nbats,,,
+https://bmhoogl.blogg.se,403,HTTP 403,nbats,2026-12-28T18:07:50Z,uncertain,1
 https://www.groovypost.com,403,HTTP 403,nbats,,,
+https://www.justalternativeto.com,0,"ConnectionError: HTTPSConnectionPool(host='www.justalternativeto.com', port=443): Max retries exceeded with url: / (Caused by NewConnecti",unknown,2026-12-28T18:07:50Z,uncertain,1
+https://autumn.divolt.xyz/attachments/fULg0Rna_8f7SC-mFIvuxjvXWiaqXuI6jrMSFGW-fb,0,Timeout,nbats,2026-12-28T18:07:50Z,uncertain,1
 https://zflixapp.vercel.app/en,404,HTTP 404,nbats,,,
 https://emulation.gametechwiki.com/index.php/SameBoy,403,HTTP 403,nbats,,,
+https://www.getsurl.com,403,HTTP 403,nbats,2026-12-28T18:07:50Z,uncertain,1
+http://receivefreesms.com,0,Timeout,#1_FREE_PALESTINE,2026-12-28T18:07:50Z,uncertain,1
+https://www.reddit.com/r/VideoEditing/wiki/faq/vfr,403,HTTP 403,unknown,2026-12-28T18:07:50Z,uncertain,1
 https://www.vatikag.com,500,HTTP 500,unknown,,,
 https://www.apksmods.com,403,HTTP 403,nbats,,,
 https://www.fluidui.com,0,"ConnErr: HTTPSConnectionPool(host='www.fluidui.com', port=443): Max retries exceeded with",nbats,,,
 https://luma-touch.com/lumafusion-for-ios-2,404,HTTP 404,nbats,,,
 https://wikifactory.com/author/jason-atkinson-wf,404,HTTP 404,unknown,,,
+https://apps.apple.com/us/app/anime-chicken/id1630632243,404,HTTP 404,nbats,2026-12-28T18:08:58Z,dead,1
 https://epiconlinetools.com,0,"ConnErr: HTTPSConnectionPool(host='epiconlinetools.com', port=443): Max retries exceeded ",nbats,,,
+https://autumn.divolt.xyz/attachments/vaHyk1IXj0EgoYkve1DYwVXnrw2ydVM6xkGX2FBLeG,0,Timeout,nbats,2026-12-28T18:08:58Z,uncertain,1
 https://rifm.org/author/rifmodev,404,HTTP 404,unknown,,,
 https://www.pcworld.pl,0,Timeout,nbats,,,
 https://greasyfork.org/en/scripts/447477,404,HTTP 404,unknown,,,
 https://armagan-easydl.herokuapp.com/),404,HTTP 404,unknown,,,
+https://autumn.divolt.xyz/attachments/z__8zN4ikw6Uu7x4scCmq4gPVyDPw-R0VhlwLxtRLD,0,Timeout,unknown,2026-12-28T18:08:58Z,uncertain,1
 https://greasyfork.org/en/scripts/425595,404,HTTP 404,nbats,,,
+https://bestlaunchers.com,0,"ConnectionError: HTTPSConnectionPool(host='bestlaunchers.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError",nbats,2026-12-28T18:08:58Z,uncertain,1
+https://rifqimulyawan.com,403,HTTP 403,nbats,2026-12-28T18:08:58Z,uncertain,1
 https://z-lib.is,0,Timeout,nbats,,,
+https://www.reddit.com/r/CommunityWorkshop,403,HTTP 403,nbats,2026-12-28T18:08:58Z,uncertain,1
 https://torrentz.colorask.com,0,"ConnErr: HTTPSConnectionPool(host='torrentz.colorask.com', port=443): Max retries exceede",nbats,,,
+https://techstray.com,0,"ConnectionError: HTTPSConnectionPool(host='techstray.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HT",unknown,2026-12-28T18:08:58Z,uncertain,1
 https://sourceforge.net/projects/regshot,403,HTTP 403,nbats,,,
+https://autumn.divolt.xyz/attachments/Y9ofdaYQz5vqTx9kxlPj1b2dzL3UFdJ0u6k97ifMZE,0,Timeout,nbats,2026-12-28T18:08:58Z,uncertain,1
+https://autumn.divolt.xyz/attachments/jF6anEUQBs_GypzA_l7pjCYvOF2S-HgAw0gyHt1CMW,0,Timeout,unknown,2026-12-28T18:08:58Z,uncertain,1
 https://www3.hdfilme.ru,0,"ConnErr: HTTPSConnectionPool(host='www3.hdfilme.ru', port=443): Max retries exceeded with",unknown,,,
 https://3lib.net,0,SSL Error,nbats,,,
 https://1lib.to,0,SSL Error,nbats,,,
+https://ww1.123watchmovies.co,0,Timeout,nbats,2026-12-28T18:08:58Z,uncertain,1
+https://redd.it/oreyow,403,HTTP 403,nbats,2026-12-28T18:08:58Z,uncertain,1
 https://justanimeforum.net,403,HTTP 403,nbats,,,
 https://zlibrary.to,0,Timeout,nbats,,,
 https://musicofapeople.com,0,"ConnErr: HTTPSConnectionPool(host='musicofapeople.com', port=443): Max retries exceeded w",nbats,,,
@@ -294,40 +441,73 @@ https://librarygenesis.pro/author/okisen710,0,Timeout,nbats,,,
 https://dl.antfiles.com,403,HTTP 403,nbats,,,
 https://antfiles.com,403,HTTP 403,nbats,,,
 https://youtube.com/@law1337,404,HTTP 404,unknown,,,
+https://autumn.divolt.xyz/attachments/DlXVGmJlf0z34W5aCKCd3Ance2WURbx-Df1EyxPSOZ,0,Timeout,nbats,2026-12-28T18:08:58Z,uncertain,1
 https://www.moviesdvdr.co,526,HTTP 526,nbats,,,
 https://www.useblackbox.io/search,404,HTTP 404,nbats,,,
 https://www.google.com/search?q=intitle%3A%22index+of%22+%2B%22last+modified%22+%2B%22parent+directory%22+.flac,429,HTTP 429,nbats,,,
 https://emulation.gametechwiki.com/index.php/HyperSpin,403,HTTP 403,nbats,,,
+https://alldebrid.com,403,HTTP 403,nbats,2026-12-28T18:08:58Z,uncertain,1
 https://www.nccoe.nist.gov,403,HTTP 403,unknown,,,
 https://bonneteer.herokuapp.com,404,HTTP 404,#1_FREE_PALESTINE,,,
+https://autumn.divolt.xyz/attachments/qQtP8eHkO_fR7ycXZW7hWF4OvvEmh2JC5FQ02vMaSU,0,Timeout,nbats,2026-12-28T18:08:58Z,uncertain,1
+https://www.reddit.com/r/QuestPiracy/comments/z6lbxv/yes_ffa_is_dead_lets_set_some_shit_straight,403,HTTP 403,nbats,2026-12-28T18:08:58Z,uncertain,1
+https://playmanity.com,0,Timeout,nbats,2026-12-28T18:08:58Z,uncertain,1
+https://www.nollyverse.com/movie/1917/download,0,"SSL Error: HTTPSConnectionPool(host='www.nollyverse.com', port=443): Max retries exceeded with url: /movie/1917",Rust1667,2026-12-28T18:08:58Z,uncertain,1
+https://www.nollyverse.com,0,"SSL Error: HTTPSConnectionPool(host='www.nollyverse.com', port=443): Max retries exceeded with url: / (Caused b",nbats,2026-12-28T18:08:58Z,uncertain,1
 https://ovopremium.com/author/liveadmin,0,SSL Error,nbats,,,
 https://ovopremium.com,0,SSL Error,nbats,,,
+https://moddingunited.xyz,0,"SSL Error: HTTPSConnectionPool(host='moddingunited.xyz', port=443): Max retries exceeded with url: / (Caused by",manuel_dust23,2026-12-28T18:08:58Z,uncertain,1
 https://1000fonts.com,403,HTTP 403,nbats,,,
+https://www.classic-games.net,403,HTTP 403,unknown,2026-12-28T18:08:58Z,uncertain,1
 https://filehostlist.miraheze.org/wiki/Free_Premium_Leeches/M,0,SSL Error,nbats,,,
+https://www.classic-games.net/author/sayewonn,403,HTTP 403,unknown,2026-12-28T18:08:58Z,uncertain,1
 https://ebookchase.com,0,"ConnErr: HTTPSConnectionPool(host='ebookchase.com', port=443): Max retries exceeded with ",nbats,,,
+https://autumn.divolt.xyz/attachments/pTEoUfxfFQ3x6z_LCcUQkbm58XM8s-WX3U4xQkzKVT,0,Timeout,unknown,2026-12-28T18:08:58Z,uncertain,1
 https://topwaresale.com/product-category/software-giveaway,0,"ConnErr: HTTPSConnectionPool(host='topwaresale.com', port=443): Max retries exceeded with",unknown,,,
 https://github.com/tg12/fresh-proxies,404,HTTP 404,nbats,,,
+https://autumn.divolt.xyz/attachments/PCeWUu_7Gmd_43cm1RO40jGysjwjwcTFewsUFHR_Au,0,Timeout,nbats,2026-12-28T18:08:58Z,uncertain,1
 https://soccerstreams100.io,0,"ConnErr: HTTPSConnectionPool(host='soccerstreams100.io', port=443): Max retries exceeded ",unknown,,,
+https://www.sportsbay.run,401,HTTP 401,nbats,2026-12-28T18:08:58Z,uncertain,1
 https://downscribd.com,0,"ConnErr: HTTPSConnectionPool(host='downscribd.com', port=443): Max retries exceeded with ",unknown,,,
+https://karanpc.com,403,HTTP 403,nbats,2026-12-28T18:08:58Z,uncertain,1
 https://scribddown.com,0,"ConnErr: HTTPSConnectionPool(host='scribddown.com', port=443): Max retries exceeded with ",unknown,,,
+https://autumn.divolt.xyz/attachments/kH27K1YDosrtU97SbJ_-CiABAUHBsMMraCcJB69kKd,0,Timeout,unknown,2026-12-28T18:08:58Z,uncertain,1
+https://www.xeplayer.com/author/admin,401,HTTP 401,nbats,2026-12-28T18:08:58Z,uncertain,1
+https://www.linuxliveusb.com/en/blog/frontpage,0,Timeout,nbats,2026-12-28T18:08:58Z,uncertain,1
 https://play.google.com/store/apps/details?id=com.CloudGame.GTA,404,HTTP 404,unknown,,,
+https://karanpc.com/author/karanpc,403,HTTP 403,nbats,2026-12-28T18:08:58Z,uncertain,1
+https://docdownload.net,403,HTTP 403,#1_FREE_PALESTINE,2026-12-28T18:08:58Z,uncertain,1
+https://www.newscon.net/d,0,"SSL Error: HTTPSConnectionPool(host='www.newscon.net', port=443): Max retries exceeded with url: /d (Caused by ",nbats,2026-12-28T18:08:58Z,uncertain,1
 https://sourceforge.net/projects/jpassrecovery,403,HTTP 403,nbats,,,
 https://github.com/ArtikusHG/IcyInstaller3,404,HTTP 404,nbats,,,
+https://membed1.com,0,"SSL Error: HTTPSConnectionPool(host='membed1.com', port=443): Max retries exceeded with url: / (Caused by SSLEr",zinklog,2026-12-28T18:08:58Z,uncertain,1
+https://vidcloud9.me,0,"ConnectionError: HTTPSConnectionPool(host='vidcloud9.me', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTT",zinklog,2026-12-28T18:08:58Z,uncertain,1
 https://naremo.com/author/support,404,HTTP 404,nbats,,,
+https://asiankdrama.com,0,"ConnectionError: HTTPSConnectionPool(host='asiankdrama.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""",zinklog,2026-12-28T18:08:58Z,uncertain,1
 https://reddit.nflstream.io,0,"ConnErr: HTTPSConnectionPool(host='reddit.nflstream.io', port=443): Max retries exceeded ",zinklog,,,
+https://www.hikarinoakariost.info,0,"SSL Error: HTTPSConnectionPool(host='www.hikarinoakariost.info', port=443): Max retries exceeded with url: / (C",unknown,2026-12-28T18:08:58Z,uncertain,1
+https://hikarinoakari.com,0,"SSL Error: HTTPSConnectionPool(host='hikarinoakari.com', port=443): Max retries exceeded with url: / (Caused by",unknown,2026-12-28T18:08:58Z,uncertain,1
 https://reddit.nhlstream.nu,0,"ConnErr: HTTPSConnectionPool(host='reddit.nhlstream.nu', port=443): Max retries exceeded ",zinklog,,,
+https://hikarinoakari.com/author/hna,0,"SSL Error: HTTPSConnectionPool(host='hikarinoakari.com', port=443): Max retries exceeded with url: /author/hna ",unknown,2026-12-28T18:08:58Z,uncertain,1
 https://www.yourmusicupdates.com,0,"ConnErr: HTTPSConnectionPool(host='www.yourmusicupdates.com', port=443): Max retries exce",nbats,,,
 https://t20.webcric.com,0,SSL Error,unknown,,,
+https://www.reddit.com/r/TheFreebieGuys,403,HTTP 403,zinklog,2026-12-28T18:08:58Z,uncertain,1
+https://sportsurge.club,0,"SSL Error: HTTPSConnectionPool(host='sportsurge.club', port=443): Max retries exceeded with url: / (Caused by S",unknown,2026-12-28T18:08:58Z,uncertain,1
 https://apktcs.com,0,"ConnErr: HTTPSConnectionPool(host='apktcs.com', port=443): Max retries exceeded with url:",nbats,,,
 https://hd.webcric.com,0,SSL Error,unknown,,,
 http://mixloads.com,503,HTTP 503,nbats,,,
 https://apktcs.com/author/apktcs,0,"ConnErr: HTTPSConnectionPool(host='apktcs.com', port=443): Max retries exceeded with url:",nbats,,,
 https://apkpoly.com,0,"ConnErr: HTTPSConnectionPool(host='apkpoly.com', port=443): Max retries exceeded with url",nbats,,,
+https://www.reddit.com/r/MLBStreams,403,HTTP 403,unknown,2026-12-28T18:08:58Z,uncertain,1
 https://www.modapkdown.com,0,"ConnErr: HTTPSConnectionPool(host='www.modapkdown.com', port=443): Max retries exceeded w",BabaYaga,,,
 https://www.freemodsapp.xyz,0,"ConnErr: HTTPSConnectionPool(host='www.freemodsapp.xyz', port=443): Max retries exceeded ",nbats,,,
+https://apkmodi.com,403,HTTP 403,nbats,2026-12-28T18:08:58Z,uncertain,1
 https://pianu.com,403,HTTP 403,nbats,,,
 https://www.softyupdates.com/search/label/GIVEAWAYS,0,Timeout,unknown,,,
+https://autumn.divolt.xyz/attachments/Ciro2nw-BjI4XUb2q0y1KxaIWlZdgEey2Nnoqobdm7,0,Timeout,Zannny,2026-12-28T18:08:58Z,uncertain,1
 https://www.cinemaflash.co,403,HTTP 403,nbats,,,
+https://autumn.divolt.xyz/attachments/_tTfNtM_iIWpA0nUXrQXzy21YqcLotiFrxeY12eTiQ,0,Timeout,nbats,2026-12-28T18:08:58Z,uncertain,1
+http://www.geekstogo.com/forum/topic/335081-frst-tutorial-how-to-use-farbar-recovery-scan-tool,403,HTTP 403,unknown,2026-12-28T18:08:58Z,uncertain,1
 https://vmbot.fsirc.net,0,"ConnErr: HTTPSConnectionPool(host='vmbot.fsirc.net', port=443): Max retries exceeded with",unknown,,,
 https://en.m.wikipedia.org/wiki/Comparison_of_web_browsers,429,HTTP 429,nbats,,,
 https://ps3r.com,526,HTTP 526,nbats,,,
@@ -335,25 +515,37 @@ https://gitlab.com/users/sign_in,403,HTTP 403,Noodles,,,
 https://m.downloadatoz.com,0,"ConnErr: HTTPSConnectionPool(host='m.downloadatoz.com', port=443): Max retries exceeded w",BabaYaga,,,
 https://dronesec.com,0,SSL Error,nbats,,,
 https://muryoueigadrama.com,0,Timeout,unknown,,,
+https://muki.io,0,"ConnectionError: HTTPSConnectionPool(host='www.materiales.barcelona', port=443): Max retries exceeded with url: / (Caused by NameResoluti",nbats,2026-12-28T18:08:58Z,uncertain,1
 https://www.tvfanatic.com,403,HTTP 403,nbats,,,
+https://techlogitic.net,0,Timeout,nbats,2026-12-28T18:10:21Z,uncertain,1
 https://ur.b-ok.cc,0,SSL Error,#1_FREE_PALESTINE,,,
+https://autumn.divolt.xyz/attachments/JddvCU7bGOkr_f9oE3oGytH0p92TcOcA1Zr39bH-l7,0,Timeout,nbats,2026-12-28T18:10:21Z,uncertain,1
 https://play.google.com/store/apps/details?id=gradient.wallpapers.maker.color.gradient.backgrounds,404,HTTP 404,nbats,,,
 https://play.google.com/store/apps/details?id=com.isidroid.sfa,404,HTTP 404,nbats,,,
 https://apkblog.net,0,SSL Error,BabaYaga,,,
 https://zlib.knat.network,403,HTTP 403,Kiwi Kitten,,,
 http://www.webdav.org,0,"ConnErr: HTTPConnectionPool(host='www.webdav.org', port=80): Max retries exceeded with ur",nbats,,,
+https://www.reddit.com/r/DeathObituaries,403,HTTP 403,nbats,2026-12-28T18:10:21Z,uncertain,1
 https://git.teknik.io/matf/rofiemoji-rofiunicode,404,HTTP 404,nbats,,,
 https://xapkmod.com,0,"ConnErr: HTTPSConnectionPool(host='xapkmod.com', port=443): Max retries exceeded with url",unknown,,,
+https://modsofapk.com,0,"ConnectionError: HTTPSConnectionPool(host='modsofapk.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HT",BabaYaga,2026-12-28T18:10:21Z,uncertain,1
 https://cloud.jiogames.com,0,SSL Error,nbats,,,
+https://www.downloadsource.net,0,Timeout,unknown,2026-12-28T18:10:21Z,uncertain,1
 https://jalingo.co,503,HTTP 503,unknown,,,
 https://www.bollyinside.com,0,"ConnErr: HTTPSConnectionPool(host='www.bollyinside.com', port=443): Max retries exceeded ",nbats,,,
 https://www.robomodo.com,500,HTTP 500,unknown,,,
 https://webdrive.com/author/webdrivewpadmin,404,HTTP 404,unknown,,,
+https://autumn.divolt.xyz/attachments/py03xvwXi1KeRwffRmuI9tgnEE9Df9TfIBOcvExyLf,0,Timeout,nbats,2026-12-28T18:10:21Z,uncertain,1
 https://www.hutgaming.com,0,"ConnErr: HTTPSConnectionPool(host='www.hutgaming.com', port=443): Max retries exceeded wi",nbats,,,
 https://www.hutgaming.com/author/admin,0,"ConnErr: HTTPSConnectionPool(host='www.hutgaming.com', port=443): Max retries exceeded wi",nbats,,,
+https://autumn.divolt.xyz/attachments/6oPrTLJdOONdxHyqTclkdJcdvwS7kiWh8hj1zwc0mZ,0,Timeout,nbats,2026-12-28T18:10:21Z,uncertain,1
 https://lampa.mx,0,SSL Error,nbats,,,
 https://movietorrent.co,0,Timeout,nbats,,,
+https://www.touchtapplay.com/author/admin,403,HTTP 403,BabaYaga,2026-12-28T18:10:21Z,uncertain,1
+https://divolt.xyz/server/01FVKH3QTSZYE1N507J615RW4R/channel/01G8EMGTAG73J0DM2AKVCMVMCC/01GQ0FJPWRM1998NSC7F7J05RF,0,Timeout,nbats,2026-12-28T18:10:21Z,uncertain,1
+https://stream2watchtv.net,0,"SSL Error: HTTPSConnectionPool(host='stream2watchtv.net', port=443): Max retries exceeded with url: / (Caused b",nbats,2026-12-28T18:10:21Z,uncertain,1
 https://serpmaze.com,0,"ConnErr: HTTPSConnectionPool(host='serpmaze.com', port=443): Max retries exceeded with ur",nbats,,,
+https://www.howtofixx.com,403,HTTP 403,nbats,2026-12-28T18:10:21Z,uncertain,1
 https://no-ht.ml,0,"ConnErr: HTTPSConnectionPool(host='no-ht.ml', port=443): Max retries exceeded with url: /",nbats,,,
 https://mejortorrent.one,0,"ConnErr: HTTPSConnectionPool(host='mejortorrent.one', port=443): Max retries exceeded wit",DERP,,,
 https://www.w3.org,403,HTTP 403,unknown,,,
@@ -361,23 +553,39 @@ https://mejortorrent.se,0,"ConnErr: HTTPSConnectionPool(host='mejortorrent.se', 
 https://mejortorrent.nz,0,"ConnErr: HTTPSConnectionPool(host='mejortorrent.nz', port=443): Max retries exceeded with",DERP,,,
 https://approm.org,0,"ConnErr: HTTPSConnectionPool(host='approm.org', port=443): Max retries exceeded with url:",unknown,,,
 https://en.download.it,403,HTTP 403,unknown,,,
+https://www.touchtapplay.com,403,HTTP 403,BabaYaga,2026-12-28T18:10:21Z,uncertain,1
+https://winfuture.de,403,HTTP 403,nbats,2026-12-28T18:10:21Z,uncertain,1
+https://divolt.xyz/server/01FVKH3QTSZYE1N507J615RW4R/channel/01FXNGTP7GVA6TMYTE54KEP4VJ/01GQAAP60BY3DR5RPB8P9BK9TR,0,Timeout,Rust1667,2026-12-28T18:10:21Z,uncertain,1
+https://divolt.xyz/server/01FVKH3QTSZYE1N507J615RW4R/channel/01FXNGTP7GVA6TMYTE54KEP4VJ/01GQA9DVV2Y187KVD47Z15BHF7,0,Timeout,Rust1667,2026-12-28T18:10:21Z,uncertain,1
+https://www.techmaish.com,0,"ConnectionError: HTTPSConnectionPool(host='www.techmaish.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(",BabaYaga,2026-12-28T18:10:21Z,uncertain,1
+http://olesport.tv,403,HTTP 403,nbats,2026-12-28T18:10:21Z,uncertain,1
+https://24sport.stream,0,"SSL Error: HTTPSConnectionPool(host='24sport.stream', port=443): Max retries exceeded with url: / (Caused by SS",nbats,2026-12-28T18:10:21Z,uncertain,1
 https://internet.org,400,HTTP 400,unknown,,,
 https://replit.com/@macusr120/WarpKeyGen,404,HTTP 404,Noodles,,,
 https://apk-freedownload.com,0,SSL Error,unknown,,,
 https://mirrorace.org/m/3DIja,403,HTTP 403,zinklog,,,
+https://www.chip.de/download/46949_Web-Apps,404,HTTP 404,AndyForelliLC,2026-12-28T18:10:21Z,dead,1
+https://www.chip.de/download/60988_Android-Apps,404,HTTP 404,AndyForelliLC,2026-12-28T18:10:21Z,dead,1
 https://nocensor.lol,403,HTTP 403,nbats,,,
 https://animeseries.nocensor.lol,403,HTTP 403,nbats,,,
+https://www.techybag.com/author/mohit,403,HTTP 403,BabaYaga,2026-12-28T18:10:21Z,uncertain,1
+https://www.techybag.com,403,HTTP 403,BabaYaga,2026-12-28T18:10:21Z,uncertain,1
+https://www.chip.de/download/59059_iPhone-Apps,404,HTTP 404,unknown,2026-12-28T18:10:21Z,dead,1
 https://siritai.folder.jp,0,SSL Error,zinklog,,,
+https://acrosync.com/home.html,0,Timeout,nbats,2026-12-28T18:10:21Z,uncertain,1
 https://hookgenie.io,0,SSL Error,nbats,,,
 https://www.1mobile2u.com,0,SSL Error,BabaYaga,,,
 https://apkmoist.com,0,"ConnErr: HTTPSConnectionPool(host='apkmoist.com', port=443): Max retries exceeded with ur",BabaYaga,,,
+https://en.wikipedia.org/wiki/Internet.org,429,HTTP 429,YeojaAideul,2026-12-28T18:10:21Z,uncertain,1
 https://fmovies.services,0,Timeout,nbats,,,
 https://9animetv.to,0,Timeout,nbats,,,
+https://androidapk.world,0,"ConnectionError: HTTPSConnectionPool(host='androidapk.world', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(""",unknown,2026-12-28T18:10:21Z,uncertain,1
 https://github.com/c032/go-animetosho,404,HTTP 404,zinklog,,,
 https://www5.himovies.to/android-movies-apk,0,"ConnErr: HTTPSConnectionPool(host='www5.himovies.to', port=443): Max retries exceeded wit",nbats,,,
 https://naijacrawl.com,0,"ConnErr: HTTPSConnectionPool(host='naijacrawl.com', port=443): Max retries exceeded with ",nbats,,,
 https://github.com/builtbybel/LoveWindowsAgain,404,HTTP 404,nbats,,,
 https://github.com/builtbybel/debotnet,404,HTTP 404,nbats,,,
+https://movie-forum.co/forum.php,0,"SSL Error: HTTPSConnectionPool(host='movie-forum.co', port=443): Max retries exceeded with url: /forum.php (Cau",nbats,2026-12-28T18:10:21Z,uncertain,1
 https://dood.so,403,HTTP 403,unknown,,,
 https://thebestvpn.com,403,HTTP 403,nbats,,,
 https://thebestvpn.com/author/robert-mardisalu,403,HTTP 403,nbats,,,
@@ -385,57 +593,92 @@ https://getmodyolo.com,0,"ConnErr: HTTPSConnectionPool(host='getmodyolo.com', po
 https://toapkcenter.com,0,"ConnErr: HTTPSConnectionPool(host='toapkcenter.com', port=443): Max retries exceeded with",BabaYaga,,,
 https://www.mp4hdd.com,0,"ConnErr: HTTPSConnectionPool(host='www.mp4hdd.com', port=443): Max retries exceeded with ",unknown,,,
 https://www.mindsumo.com,530,HTTP 530,nbats,,,
+https://www.1337xx.to,403,HTTP 403,nbats,2026-12-28T18:10:21Z,uncertain,1
 https://thepiratebay.se.net,0,"ConnErr: HTTPSConnectionPool(host='thepiratebay.se.net', port=443): Max retries exceeded ",unknown,,,
 https://www.eurekalert.org,405,HTTP 405,unknown,,,
 https://lekuluent.com/#,0,SSL Error,nbats,,,
+https://autumn.divolt.xyz/attachments/LF08AZ8W0YcfeD_ZvZyyojAARwj-wrN4GiEnTLpguP,0,Timeout,nbats,2026-12-28T18:10:21Z,uncertain,1
+https://autumn.divolt.xyz/attachments/ghyJXY80Au6TWS1KtptUNRrkZJ2gE-cVxuAhYFQ7ze,0,Timeout,unknown,2026-12-28T18:10:21Z,uncertain,1
+https://new.reddit.com/r/IPFS_Hashes/comments/lh6d8t/the_hitchhikers_guide_to_online_anonymity,403,HTTP 403,unknown,2026-12-28T18:10:21Z,uncertain,1
 https://nocensor.sbs,0,Timeout,nbats,,,
+https://fluidicice.com,0,"ConnectionError: HTTPSConnectionPool(host='fluidicice.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(""HT",nbats,2026-12-28T18:10:21Z,uncertain,1
+https://en.wikipedia.org/wiki/David_Thorne_(writer)#27bslash6,429,HTTP 429,unknown,2026-12-28T18:10:21Z,uncertain,1
 https://www.ctbuh.org,0,SSL Error,nbats,,,
 https://originality.ai/author/adminplagiarismteam-com,404,HTTP 404,nbats,,,
 https://4chancode.org,404,HTTP 404,YeojaAideul,,,
 https://toolfinder.xyz,404,HTTP 404,unknown,,,
 https://reddit-chan.vercel.app,429,HTTP 429,unknown,,,
 https://reddit-chan.vercel.app/cm/thread/3744428,429,HTTP 429,unknown,,,
+https://old.reddit.com/r/IPFS_Hashes,403,HTTP 403,unknown,2026-12-28T18:10:21Z,uncertain,1
 https://www.nichelheim.net,0,"ConnErr: HTTPSConnectionPool(host='www.nichelheim.net', port=443): Max retries exceeded w",nbats,,,
 https://appsgag.com/en,0,"ConnErr: HTTPSConnectionPool(host='appsgag.com', port=443): Max retries exceeded with url",nbats,,,
 https://www.movio.la,0,"ConnErr: HTTPSConnectionPool(host='www.movio.la', port=443): Max retries exceeded with ur",nbats,,,
+https://autumn.divolt.xyz/attachments/exB8QuVzcsIeeKtxxoCTyyovDxjm3sgR9A2YFes6kK,0,Timeout,nbats,2026-12-28T18:10:21Z,uncertain,1
+https://pointofconvergence.net,0,"ConnectionError: HTTPSConnectionPool(host='pointofconvergence.net', port=443): Max retries exceeded with url: / (Caused by NameResolution",nbats,2026-12-28T18:11:52Z,uncertain,1
+https://divulge-scans.tumblr.com/buymanga,403,HTTP 403,nbats,2026-12-28T18:11:52Z,uncertain,1
 https://streamsb.pro,0,"ConnErr: HTTPSConnectionPool(host='streamsb.pro', port=443): Max retries exceeded with ur",nbats,,,
 https://skyhtech.net,0,"ConnErr: HTTPSConnectionPool(host='skyhtech.net', port=443): Max retries exceeded with ur",unknown,,,
 https://reddit.zendesk.com/hc,403,HTTP 403,unknown,,,
 https://balland-germain.fr,0,"ConnErr: HTTPSConnectionPool(host='balland-germain.fr', port=443): Max retries exceeded w",unknown,,,
 https://apkfenta.com,0,"ConnErr: HTTPSConnectionPool(host='apkfenta.com', port=443): Max retries exceeded with ur",BabaYaga,,,
 https://apktornado.com,0,"ConnErr: HTTPSConnectionPool(host='apktornado.com', port=443): Max retries exceeded with ",BabaYaga,,,
+https://autumn.divolt.xyz/attachments/BO6syAlkzF1pBKPQP6O4oDxFaTBG8HhrFS11VMCvzb,0,Timeout,nbats,2026-12-28T18:11:52Z,uncertain,1
 https://autounsubscribe.me,0,"ConnErr: HTTPSConnectionPool(host='autounsubscribe.me', port=443): Max retries exceeded w",nbats,,,
 https://onekb.uber.space,0,"ConnErr: HTTPSConnectionPool(host='onekb.uber.space', port=443): Max retries exceeded wit",nbats,,,
 https://ailab.wondershare.com/tools,403,HTTP 403,unknown,,,
 https://360modbaixar.com,0,"ConnErr: HTTPSConnectionPool(host='360modbaixar.com', port=443): Max retries exceeded wit",BabaYaga,,,
 https://gitbackups.io,0,"ConnErr: HTTPSConnectionPool(host='gitbackups.io', port=443): Max retries exceeded with u",unknown,,,
+https://joostjansen.me,0,"ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",nbats,2026-12-28T18:11:52Z,uncertain,1
 https://greasyfork.org/en/scripts/457853-flypass-bypass-fly-inc-shortlink,404,HTTP 404,unknown,,,
 https://tooly.win,520,HTTP 520,nbats,,,
 https://app.app-valley.vip,0,"ConnErr: HTTPSConnectionPool(host='app.app-valley.vip', port=443): Max retries exceeded w",nbats,,,
+https://tutubox.io,0,"SSL Error: HTTPSConnectionPool(host='tutubox.io', port=443): Max retries exceeded with url: / (Caused by SSLErr",nbats,2026-12-28T18:11:52Z,uncertain,1
 https://www.androidfreeapks.com,0,"ConnErr: HTTPSConnectionPool(host='www.androidfreeapks.com', port=443): Max retries excee",BabaYaga,,,
+https://autumn.divolt.xyz/attachments/p4rdFMvPLfptOBNMVRWRbglHzZawuc7c_0-DEAf3tJ,0,Timeout,nbats,2026-12-28T18:11:52Z,uncertain,1
 https://ky.softmedal.com,0,"ConnErr: HTTPSConnectionPool(host='ky.softmedal.com', port=443): Max retries exceeded wit",unknown,,,
+https://romsmania.cc,0,"SSL Error: HTTPSConnectionPool(host='romsmania.cc', port=443): Max retries exceeded with url: / (Caused by SSLE",nbats,2026-12-28T18:11:52Z,uncertain,1
+https://autumn.divolt.xyz/attachments/-shqhr5qQ0jf6ou7K7SPP-3aveAFzN_ZwjQDUUawqV,0,Timeout,YeojaAideul,2026-12-28T18:11:52Z,uncertain,1
 https://artsmart.ai,403,HTTP 403,nbats,,,
 https://androidteka.com,0,"ConnErr: HTTPSConnectionPool(host='androidteka.com', port=443): Max retries exceeded with",unknown,,,
+https://www.youtube.com/watch?v=5TsExiAsCXA,429,HTTP 429,YeojaAideul,2026-12-28T18:11:52Z,uncertain,1
+https://autumn.divolt.xyz/attachments/rzShtppV-_6TrRA-n6GohqmmrCKv8Cmo-1Tneoial3,0,Timeout,nbats,2026-12-28T18:11:52Z,uncertain,1
+https://reddit.com/r/Piracy/comments/pt5uv9/noob_guide_to_sideloading_in_ios,403,HTTP 403,K.ai,2026-12-28T18:11:52Z,uncertain,1
+https://leiapix.com,0,"SSL Error: HTTPSConnectionPool(host='leiapix.com', port=443): Max retries exceeded with url: / (Caused by SSLEr",nbats,2026-12-28T18:11:52Z,uncertain,1
 https://libreddit.foss.wtf/r/PiratedGames/comments/jptm2g/archive_of_light_repacks,0,"ConnErr: HTTPSConnectionPool(host='libreddit.foss.wtf', port=443): Max retries exceeded w",K.ai,,,
 https://www.allmoddedapk.com,0,"ConnErr: HTTPSConnectionPool(host='www.allmoddedapk.com', port=443): Max retries exceeded",BabaYaga,,,
 https://trickmekar.com,0,"ConnErr: HTTPSConnectionPool(host='trickmekar.com', port=443): Max retries exceeded with ",unknown,,,
 https://www.gamemoddownload.com,0,"ConnErr: HTTPSConnectionPool(host='www.gamemoddownload.com', port=443): Max retries excee",unknown,,,
 http://reader.evilflowers.com,0,"ConnErr: HTTPConnectionPool(host='reader.evilflowers.com', port=80): Max retries exceeded",unknown,,,
 https://addons.mozilla.org/en-US/firefox/addon/ad-link,404,HTTP 404,nbats,,,
+https://www.reddit.com/r/antivirus/comments/zfle03/is_voiceai_a_virus,403,HTTP 403,AndyForelliLC,2026-12-28T18:11:52Z,uncertain,1
+https://flamescans.org,0,"SSL Error: HTTPSConnectionPool(host='flamescans.org', port=443): Max retries exceeded with url: / (Caused by SS",unknown,2026-12-28T18:11:52Z,uncertain,1
 https://top.gg/bot/751148743901970622?tab=overview,403,HTTP 403,zinklog,,,
+https://motokare.xyz,0,"SSL Error: HTTPSConnectionPool(host='motokare.xyz', port=443): Max retries exceeded with url: / (Caused by SSLE",zinklog,2026-12-28T18:11:52Z,uncertain,1
+https://www.topandroidpro.com,0,"SSL Error: HTTPSConnectionPool(host='www.topandroidpro.com', port=443): Max retries exceeded with url: / (Cause",BabaYaga,2026-12-28T18:11:52Z,uncertain,1
+https://apkcombo.com,403,HTTP 403,unknown,2026-12-28T18:11:52Z,uncertain,1
 https://www.mangageek.tk,0,"ConnErr: HTTPSConnectionPool(host='www.mangageek.tk', port=443): Max retries exceeded wit",unknown,,,
+https://okandro.org,0,"SSL Error: HTTPSConnectionPool(host='okandro.org', port=443): Max retries exceeded with url: / (Caused by SSLEr",BabaYaga,2026-12-28T18:11:52Z,uncertain,1
+https://www.technogone.com,0,Timeout,unknown,2026-12-28T18:11:52Z,uncertain,1
 https://download.it,403,HTTP 403,nbats,,,
+https://manga.fascans.com,0,"SSL Error: HTTPSConnectionPool(host='manga.fascans.com', port=443): Max retries exceeded with url: / (Caused by",unknown,2026-12-28T18:11:52Z,uncertain,1
 https://unofficialcbr.home.blog,403,HTTP 403,zinklog,,,
+https://boyslove.me,0,"SSL Error: HTTPSConnectionPool(host='boyslove.me', port=443): Max retries exceeded with url: / (Caused by SSLEr",unknown,2026-12-28T18:11:52Z,uncertain,1
 https://www.essaysoft.net/index.html,0,Exceeded 30 redirects.,nbats,,,
 https://www.sfsite.com,0,"ConnErr: HTTPSConnectionPool(host='www.sfsite.com', port=443): Max retries exceeded with ",unknown,,,
 https://appxv.com,0,Timeout,unknown,,,
+https://gamer-torrent.com,0,"SSL Error: HTTPSConnectionPool(host='gamer-torrent.com', port=443): Max retries exceeded with url: / (Caused by",zinklog,2026-12-28T18:11:52Z,uncertain,1
 https://www.91mobiles.com,403,HTTP 403,unknown,,,
+https://www.reddit.com/r/csbooks,403,HTTP 403,unknown,2026-12-28T18:11:52Z,uncertain,1
+https://www.reddit.com/r/econbooks,403,HTTP 403,zinklog,2026-12-28T18:11:52Z,uncertain,1
+https://www.reddit.com/r/textbookfinder,403,HTTP 403,unknown,2026-12-28T18:11:52Z,uncertain,1
 https://bayfiles.com/m5T2A4V7y4/opendirectorytom3u_exe,0,"ConnErr: HTTPSConnectionPool(host='bayfiles.com', port=443): Max retries exceeded with ur",nbats,,,
 https://www.divxtorrent.com,0,"ConnErr: HTTPSConnectionPool(host='www.divxtorrent.com', port=443): Max retries exceeded ",Rust1667,,,
+https://www.reddit.com/r/software/comments/9s7wyb/whats_the_deal_with_sites_like_cnet_softonic_and/e8mtye9,403,HTTP 403,nbats,2026-12-28T18:11:52Z,uncertain,1
 https://www.archyde.com,403,HTTP 403,unknown,,,
 https://cs3docs.pages.dev,0,"ConnErr: HTTPSConnectionPool(host='cs3docs.pages.dev', port=443): Max retries exceeded wi",Noodles,,,
 https://apkdatamod.com,0,"ConnErr: HTTPSConnectionPool(host='apkdatamod.com', port=443): Max retries exceeded with ",unknown,,,
 https://haxsoft.com,403,HTTP 403,nbats,,,
+https://fely.online,0,"SSL Error: HTTPSConnectionPool(host='fely.online', port=443): Max retries exceeded with url: / (Caused by SSLEr",BabaYaga,2026-12-28T18:11:52Z,uncertain,1
 https://metaphysic.ai,0,Timeout,nbats,,,
 https://github.com/sxbai/root-on-replit,404,HTTP 404,nbats,,,
 https://valle-demo.github.io,404,HTTP 404,nbats,,,
@@ -443,60 +686,96 @@ https://docs.cloudstream.cf,0,"ConnErr: HTTPSConnectionPool(host='docs.cloudstre
 https://onconsulting.es,0,"ConnErr: HTTPSConnectionPool(host='onconsulting.es', port=443): Max retries exceeded with",BabaYaga,,,
 https://www.techvillian.com,0,"ConnErr: HTTPSConnectionPool(host='www.techvillian.com', port=443): Max retries exceeded ",unknown,,,
 https://topandroidds.com,0,"ConnErr: HTTPSConnectionPool(host='topandroidds.com', port=443): Max retries exceeded wit",unknown,,,
+https://www.divxtotal.pl,0,"ConnectionError: HTTPSConnectionPool(host='www.divxtotal.pl', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(",Rust1667,2026-12-28T18:11:52Z,uncertain,1
 https://androidflagship.com,521,HTTP 521,unknown,,,
 https://nerdschalk.com,403,HTTP 403,unknown,,,
 https://apkfreeload.com,0,"ConnErr: HTTPSConnectionPool(host='apkfreeload.com', port=443): Max retries exceeded with",BabaYaga,,,
+https://www.gamerson.com,403,HTTP 403,BabaYaga,2026-12-28T18:11:52Z,uncertain,1
 https://reaperscans.com,0,Timeout,zinklog,,,
+https://apklands.com,0,"SSL Error: HTTPSConnectionPool(host='apklands.com', port=443): Max retries exceeded with url: / (Caused by SSLE",unknown,2026-12-28T18:11:52Z,uncertain,1
+https://www.cornel1801.com/index.html,0,Timeout,nbats,2026-12-28T18:11:52Z,uncertain,1
 https://www.askcorpora.com,402,HTTP 402,nbats,,,
 https://retizen.republica.co.id,0,"ConnErr: HTTPSConnectionPool(host='retizen.republica.co.id', port=443): Max retries excee",unknown,,,
 https://www.8x8.com,429,HTTP 429,zinklog,,,
 https://getdost.com,0,SSL Error,nbats,,,
 https://www.formulagod.ai,0,"ConnErr: HTTPSConnectionPool(host='www.formulagod.ai', port=443): Max retries exceeded wi",nbats,,,
+https://autumn.divolt.xyz/attachments/R4pZd-ewxPcio7LJ7cQk2dpurGyXRCKIuoC-grTyGL,0,Timeout,nbats,2026-12-28T18:11:52Z,uncertain,1
+https://cracked-gamespc.com,0,"SSL Error: HTTPSConnectionPool(host='cracked-gamespc.com', port=443): Max retries exceeded with url: / (Caused ",nbats,2026-12-28T18:11:52Z,uncertain,1
 https://modfree.io,0,Timeout,nbats,,,
 https://www.ayovaksindinkeskdi.id,0,Timeout,unknown,,,
 https://sourceforge.net/projects/hypermammut,403,HTTP 403,nbats,,,
 https://www.canada.ca,0,Timeout,nbats,,,
 https://bajaebooksgratis.com,0,Timeout,Rust1667,,,
 https://www.readbengalibooks.com,0,SSL Error,qiracy,,,
+https://www.reddit.com/r/PiratedGames/comments/o3eteo/low_spec_experience_free,403,HTTP 403,AndyForelliLC,2026-12-28T18:11:52Z,uncertain,1
 https://modgameapk.net,0,Timeout,unknown,,,
 https://www.deepdyve.com,403,HTTP 403,unknown,,,
 https://cubebrush.co/goro?product_id=ubf03q,403,HTTP 403,nbats,,,
 https://www.3d.sk/photos/freeSample,403,HTTP 403,nbats,,,
+https://autumn.divolt.xyz/attachments/7QIVQisRlBe4fMBNvaPu_ddwyZcUspJ0bs3Fk81Am8,0,Timeout,YeojaAideul,2026-12-28T18:11:52Z,uncertain,1
+https://popi.tech/wget/.books,403,HTTP 403,nbats,2026-12-28T18:11:52Z,uncertain,1
+https://apkdevil.com,0,Timeout,BabaYaga,2026-12-28T18:11:52Z,uncertain,1
 https://www.dxo.com,403,HTTP 403,unknown,,,
 https://open-assistant.io,0,Timeout,nbats,,,
+https://apps-apk.net,0,Timeout,BabaYaga,2026-12-28T18:11:52Z,uncertain,1
 https://bagel.ai,0,SSL Error,nbats,,,
+https://www.getshopme.com,403,HTTP 403,nbats,2026-12-28T18:11:52Z,uncertain,1
+https://storyteller.website,0,"ConnectionError: HTTPSConnectionPool(host='storyteller.website', port=443): Max retries exceeded with url: / (Caused by NewConnectionErro",nbats,2026-12-28T18:11:52Z,uncertain,1
 https://ml.nexusapk.com,0,"ConnErr: HTTPSConnectionPool(host='ml.nexusapk.com', port=443): Max retries exceeded with",unknown,,,
 https://en.m.wikipedia.org/wiki/Tistory,429,HTTP 429,unknown,,,
+https://lazynezumi.com,0,Timeout,nbats,2026-12-28T18:11:52Z,uncertain,1
 https://techzbin.com,0,SSL Error,BabaYaga,,,
 https://omarzcrack.net,0,"ConnErr: HTTPSConnectionPool(host='omarzcrack.net', port=443): Max retries exceeded with ",BabaYaga,,,
 https://waytosoftware.com,0,"ConnErr: HTTPSConnectionPool(host='waytosoftware.com', port=443): Max retries exceeded wi",unknown,,,
 https://money-mod.top,0,"ConnErr: HTTPSConnectionPool(host='money-mod.top', port=443): Max retries exceeded with u",unknown,,,
+https://rollingapk.com,0,"ConnectionError: HTTPSConnectionPool(host='rollingapk.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""H",unknown,2026-12-28T18:11:52Z,uncertain,1
 https://japanesetorrents.wordpress.com,403,HTTP 403,unknown,,,
+https://apkstart.com,0,Timeout,unknown,2026-12-28T18:11:52Z,uncertain,1
 https://github.com/Gerizard/twitchutilities,404,HTTP 404,YeojaAideul,,,
+https://www.cia-3ds.com,0,"SSL Error: HTTPSConnectionPool(host='www.cia-3ds.com', port=443): Max retries exceeded with url: / (Caused by S",nbats,2026-12-28T18:11:52Z,uncertain,1
 https://www.fmhy.ml/guides,0,"ConnErr: HTTPSConnectionPool(host='www.fmhy.ml', port=443): Max retries exceeded with url",nbats,,,
 https://help.replika.ai/hc/en-us/articles/360000885432-Is-my-conversation-with-Replika-encrypted-,403,HTTP 403,unknown,,,
+https://www.reddit.com/r/freedeezerarl,403,HTTP 403,zinklog,2026-12-28T18:13:12Z,uncertain,1
 https://allglobalupdates.com,404,HTTP 404,BabaYaga,,,
 http://www.rhinohouse.com,0,Timeout,nbats,,,
+https://tomadivx.net,523,HTTP 523,Rust1667,2026-12-28T18:13:12Z,uncertain,1
 https://myfiles.su/index.php?language=EN,0,"ConnErr: HTTPSConnectionPool(host='myfiles.su', port=443): Max retries exceeded with url:",nbats,,,
 https://www.wco.tv/why-do-i-have-to-be-a-premium-user,403,HTTP 403,nbats,,,
+https://www.youtube.com/watch?v=uyrhmVSKwxE,429,HTTP 429,nbats,2026-12-28T18:13:12Z,uncertain,1
 https://www.apkboxx.com,0,"ConnErr: HTTPSConnectionPool(host='www.apkboxx.com', port=443): Max retries exceeded with",nbats,,,
+https://gitlab.com/pikatrack/pikatrack,403,HTTP 403,nbats,2026-12-28T18:13:12Z,uncertain,1
+https://youtu.be/uyrhmVSKwxE,429,HTTP 429,nbats,2026-12-28T18:13:12Z,uncertain,1
 https://adzcentral.com,0,Timeout,unknown,,,
 https://techbigs.games,0,Timeout,BabaYaga,,,
+https://autumn.divolt.xyz/attachments/6Pc3oqmFuEgsbE4nwtveBgBaqK6UpidYTwQDBigQMy,0,Timeout,nbats,2026-12-28T18:13:12Z,uncertain,1
+https://apkguy.com,0,"ConnectionError: HTTPSConnectionPool(host='apkguy.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(""HTTPSC",nbats,2026-12-28T18:13:12Z,uncertain,1
 http://theanticraft.com,0,"ConnErr: HTTPConnectionPool(host='theanticraft.com', port=80): Max retries exceeded with ",nbats,,,
+https://golightstream.com,202,,nbats,2026-12-28T18:13:12Z,uncertain,1
 https://cuevana3.vg,0,SSL Error,Progamerz,,,
 https://artifact.news,530,HTTP 530,unknown,,,
+https://autumn.divolt.xyz/attachments/MJ19ocrqKcUZRqFQatvLJ5F8LHqAViPE_6pizRDscJ,0,Timeout,unknown,2026-12-28T18:13:12Z,uncertain,1
 https://www.useblackbox.io,404,HTTP 404,nbats,,,
+https://autumn.divolt.xyz/attachments/tiCe8PWZXgj1SiGeX-yA8BppcqA8lChoq1r3uHYWtr,0,Timeout,unknown,2026-12-28T18:13:12Z,uncertain,1
+https://www.wcxs5.com,0,"SSL Error: HTTPSConnectionPool(host='www.wcxs5.com', port=443): Max retries exceeded with url: / (Caused by SSL",Progamerz,2026-12-28T18:13:12Z,uncertain,1
+https://torrentsdepeliculas.org,0,"SSL Error: HTTPSConnectionPool(host='torrentsdepeliculas.org', port=443): Max retries exceeded with url: / (Cau",Progamerz,2026-12-28T18:13:12Z,uncertain,1
+https://autumn.divolt.xyz/attachments/HNGqvRaTxjO9_9-G9t3M4i87mYkqO1ho5od06-A2cr,0,Timeout,nbats,2026-12-28T18:13:12Z,uncertain,1
+https://bvckup2.com,0,"SSL Error: HTTPSConnectionPool(host='bvckup2.com', port=443): Max retries exceeded with url: / (Caused by SSLEr",nbats,2026-12-28T18:13:12Z,uncertain,1
 https://en.cursor.style,404,HTTP 404,nbats,,,
 https://www.elitetorrent.wf,0,Timeout,Rust1667,,,
+https://raidofgame.com,401,HTTP 401,nbats,2026-12-28T18:13:12Z,uncertain,1
 https://www.glassdoor.co.in/index.htm,403,HTTP 403,unknown,,,
+https://autumn.divolt.xyz/attachments/W7adJz09DdxEiQHZvffsac4etFOS_aOUBnWFKurZpR,0,Timeout,unknown,2026-12-28T18:13:12Z,uncertain,1
+https://apkcombo.com/rom-patcher/com.xperia64.rompatcher,403,HTTP 403,zinklog,2026-12-28T18:13:12Z,uncertain,1
 https://anime8.ru,0,Timeout,nbats,,,
 https://play.google.com/store/apps/details?id=org.zloy.android.downloader,404,HTTP 404,nbats,,,
 https://downloadkingrootapk.com,0,"ConnErr: HTTPSConnectionPool(host='downloadkingrootapk.com', port=443): Max retries excee",Hot,,,
+https://aimhaven.com,202,,nbats,2026-12-28T18:13:12Z,uncertain,1
 https://google.org/publicalerts,404,HTTP 404,zinklog,,,
 https://stremio-addons.netlify.app/stremi-od.html,404,HTTP 404,static,,,
 https://apkcima.com,404,HTTP 404,nbats,,,
 http://duckduckroll.ml,0,"ConnErr: HTTPConnectionPool(host='duckduckroll.ml', port=80): Max retries exceeded with u",zinklog,,,
 https://thispersondoesnotexist.xyz,0,"ConnErr: HTTPSConnectionPool(host='thispersondoesnotexist.xyz', port=443): Max retries ex",unknown,,,
+https://www.reddit.com/r/Stumbledon,403,HTTP 403,zinklog,2026-12-28T18:13:12Z,uncertain,1
 https://thiscitydoesnotexist.com,500,HTTP 500,unknown,,,
 https://activechat.ai/author/admin,404,HTTP 404,zinklog,,,
 https://blahaj.lgbt,0,SSL Error,Progamerz,,,
