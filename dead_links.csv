@@ -792,17 +792,31 @@ https://fullversiontrial.co,403,HTTP 403,zinklog,,,
 https://forpc.info,0,"ConnErr: HTTPSConnectionPool(host='forpc.info', port=443): Max retries exceeded with url:",zinklog,,,
 https://macsoftwarepro.com,0,"ConnErr: HTTPSConnectionPool(host='macsoftwarepro.com', port=443): Max retries exceeded w",zinklog,,,
 https://suamaynhanh.vn,0,"ConnErr: HTTPSConnectionPool(host='suamaynhanh.vn', port=443): Max retries exceeded with ",zinklog,,,
+https://piratepc.me,0,"SSL Error: HTTPSConnectionPool(host='piratepc.me', port=443): Max retries exceeded with url: / (Caused by SSLEr",zinklog,2026-12-30T23:54:41Z,uncertain,1
 https://cracksoftwaress.net,0,"ConnErr: HTTPSConnectionPool(host='cracksoftwaress.net', port=443): Max retries exceeded ",zinklog,,,
 https://borntohell.com,0,"ConnErr: HTTPSConnectionPool(host='borntohell.com', port=443): Max retries exceeded with ",unknown,,,
 https://apkdays.com,0,"ConnErr: HTTPSConnectionPool(host='apkdays.com', port=443): Max retries exceeded with url",zinklog,,,
+https://forum.xda-developers.com/t/total-mod-playing-with-fire-v4-new-lazyleanback-installer-androidtv-on-firetv.3629990,403,HTTP 403,unknown,2026-12-30T23:54:41Z,uncertain,1
 https://apk-open.com,0,"ConnErr: HTTPSConnectionPool(host='apk-open.com', port=443): Max retries exceeded with ur",zinklog,,,
 https://www.waftr.com/category/windows,404,HTTP 404,zinklog,,,
+https://efreeware.net,403,HTTP 403,zinklog,2026-12-30T23:54:41Z,uncertain,1
 https://apkwhiz.com,0,"ConnErr: HTTPSConnectionPool(host='apkwhiz.com', port=443): Max retries exceeded with url",zinklog,,,
 https://infopedia24.com,404,HTTP 404,zinklog,,,
+https://www.apkmod.co,0,"SSL Error: HTTPSConnectionPool(host='www.apkmod.co', port=443): Max retries exceeded with url: / (Caused by SSL",zinklog,2026-12-30T23:54:41Z,uncertain,1
+https://hitnfind.com,403,HTTP 403,unknown,2026-12-30T23:54:41Z,uncertain,1
+https://mobilegames.world,0,"ConnectionError: HTTPSConnectionPool(host='mobilegames.world', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(",zinklog,2026-12-30T23:54:41Z,uncertain,1
+https://latestadobe.com,0,"SSL Error: HTTPSConnectionPool(host='latestadobe.com', port=443): Max retries exceeded with url: / (Caused by S",zinklog,2026-12-30T23:54:41Z,uncertain,1
+https://www.swaroopcreation.com,403,HTTP 403,zinklog,2026-12-30T23:54:41Z,uncertain,1
+https://www.novahax.com,0,"SSL Error: HTTPSConnectionPool(host='www.novahax.com', port=443): Max retries exceeded with url: / (Caused by S",zinklog,2026-12-30T23:54:41Z,uncertain,1
+https://www.iwindowsgeek.com,0,"ConnectionError: HTTPSConnectionPool(host='www.iwindowsgeek.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr",zinklog,2026-12-30T23:54:41Z,uncertain,1
+https://activeapk.com,0,"SSL Error: HTTPSConnectionPool(host='activeapk.com', port=443): Max retries exceeded with url: / (Caused by SSL",zinklog,2026-12-30T23:54:41Z,uncertain,1
 https://www.trendkomik.com/blog,0,"ConnErr: HTTPSConnectionPool(host='www.trendkomik.com', port=443): Max retries exceeded w",zinklog,,,
 https://ansarigaming.in,0,"ConnErr: HTTPSConnectionPool(host='ansarigaming.in', port=443): Max retries exceeded with",zinklog,,,
+https://apkmod.co,0,"SSL Error: HTTPSConnectionPool(host='apkmod.co', port=443): Max retries exceeded with url: / (Caused by SSLErro",zinklog,2026-12-30T23:54:41Z,uncertain,1
 https://apkbazaar.ekdumzakaas.com,403,HTTP 403,zinklog,,,
+https://www.androidauthority.com,403,HTTP 403,zinklog,2026-12-30T23:54:41Z,uncertain,1
 https://0xzx.com,403,HTTP 403,zinklog,,,
+https://gs2us.com,0,Timeout,zinklog,2026-12-30T23:54:41Z,uncertain,1
 https://appdroi.mobi,530,HTTP 530,zinklog,,,
 https://robyl.com,0,"ConnErr: HTTPSConnectionPool(host='robyl.com', port=443): Max retries exceeded with url: ",zinklog,,,
 https://appszx.com,404,HTTP 404,zinklog,,,
