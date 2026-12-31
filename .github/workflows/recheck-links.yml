@@ -21,7 +21,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: recheck-links
+  group: data-pipeline
   cancel-in-progress: false
 
 jobs:
